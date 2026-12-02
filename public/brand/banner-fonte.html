@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url("../fonts/Inter-Black.otf");font-weight:900}
+@font-face{font-family:Inter;src:url("../fonts/Inter-Medium.otf");font-weight:500}
+@font-face{font-family:Mono;src:url("../fonts/DejaVuSansMono-Bold.ttf")}
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden;background:#070B17}
+.t{position:absolute;left:930px;top:610px;color:#F4F7FF;font-family:Inter;font-weight:900;font-size:104px;letter-spacing:-3px;line-height:1}
+.t span{color:#38BDF8}
+.s{position:absolute;left:934px;top:730px;font-family:Inter;font-weight:500;font-size:44px;color:#A9B4DD}
+.c{position:absolute;left:934px;top:800px;font-family:Mono;font-size:32px;color:#FB7185}
+</style></head><body>
+<svg width="2560" height="1440" viewBox="0 0 2560 1440" xmlns="http://www.w3.org/2000/svg" style="position:absolute;left:0;top:0">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#16204A"/><stop offset="0.55" stop-color="#0C1330"/><stop offset="1" stop-color="#070B17"/></radialGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#E11D48"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="rgba(148,163,255,0.07)" stroke-width="2"/></pattern>
+  </defs>
+  <rect width="2560" height="1440" fill="url(#bg)"/><rect width="2560" height="1440" fill="url(#grid)"/>
+  <circle cx="760" cy="720" r="420" fill="#22D3EE" opacity="0.16" filter="url(#glow)"/>
+  <circle cx="1700" cy="640" r="420" fill="#8B5CF6" opacity="0.16" filter="url(#glow)"/>
+  <g transform="translate(700 720) scale(0.5) translate(-540 -560)"><g transform="translate(540 560) scale(1.18) translate(-540 -560)">
+  <!-- legs as code brackets -->
+  <g stroke="#38BDF8" stroke-width="30" stroke-linecap="round" fill="none">
+    <path d="M330 470 L250 420"/><path d="M320 590 L220 590"/><path d="M335 710 L255 770"/>
+    <path d="M750 470 L830 420"/><path d="M760 590 L860 590"/><path d="M745 710 L825 770"/>
+  </g>
+  <!-- antennae -->
+  <g stroke="#A78BFA" stroke-width="22" stroke-linecap="round" fill="none">
+    <path d="M490 330 Q450 250 395 235"/><path d="M590 330 Q630 250 685 235"/>
+  </g>
+  <circle cx="392" cy="234" r="22" fill="#A78BFA"/><circle cx="688" cy="234" r="22" fill="#A78BFA"/>
+  <!-- body -->
+  <ellipse cx="540" cy="610" rx="215" ry="250" fill="url(#shell)" stroke="#F4F7FF" stroke-width="14"/>
+  <line x1="540" y1="365" x2="540" y2="855" stroke="#F4F7FF" stroke-width="12" opacity="0.9" transform="translate(0,0)"/>
+  <!-- spots as a "500" error code feel -->
+  <circle cx="455" cy="545" r="38" fill="#070B17" opacity="0.85"/>
+  <circle cx="625" cy="545" r="38" fill="#070B17" opacity="0.85"/>
+  <circle cx="470" cy="690" r="30" fill="#070B17" opacity="0.85"/>
+  <circle cx="610" cy="690" r="30" fill="#070B17" opacity="0.85"/>
+  <!-- head -->
+  <ellipse cx="540" cy="345" rx="120" ry="88" fill="#0E1630" stroke="#F4F7FF" stroke-width="14"/>
+  <circle cx="497" cy="338" r="18" fill="#F4F7FF"/><circle cx="583" cy="338" r="18" fill="#F4F7FF"/>
+  </g></g>
+</svg>
+<div class="t">BUGS DE <span>PRODUÇÃO</span></div>
+<div class="s">Backend em 1 minuto. Casos reais.</div>
+<div class="c">// segue pra não ser o próximo</div>
+</body></html>
