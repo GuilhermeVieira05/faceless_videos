@@ -1,0 +1,106 @@
+{
+	"id": "bug-milenio-009",
+	"niche": "programacao",
+	"title": "Bug do Milênio: a bomba-relógio de dois dígitos",
+	"fontes": [
+		"Senate Special Committee on the Year 2000 Technology Problem, 'Y2K Aftermath: Crisis Averted' (relatório final, fev/2000) — link oficial a confirmar (govinfo.gov)"
+	],
+	"revisar": "CONFIRMAR: (a) motivo de guardar só dois dígitos do ano = economizar espaço/memória cara (explicação corrente, conferir no relatório); (b) 'milhares de profissionais passaram anos revisando código' e 'quase nada deu errado' (relatório do Senado; não citei valores em dólares nem números de falhas); (c) 'o computador podia ler 1900' (era o risco, não o que sempre ocorria). Lição 'prevenção que funciona parece exagero' é editorial. Molde do 008b (aprovado). Fala sem sigla soletrada; poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem (ver 008b). Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01, relatório do Senado fev/2000 aberto): relatório diz que os eventos foram 'minor, localized, and short-lived' (por isso a fala deixou de dizer 'quase nada deu errado'); 'many thousands of people deserve credit'; havia casos reais de data 1900 (Knoxville, Medicare). O MOTIVO dos dois dígitos (espaço/memória cara) NÃO está no relatório: é explicação corrente, falta fonte própria.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Bug do Milênio: *a bomba-relógio de dois dígitos*",
+			"character": {
+				"pose": "surpresa",
+				"lado": "direita"
+			},
+			"fundo": "Prédio de escritórios à noite com um relógio gigante marcando meia-noite e computadores acesos, joaninha de olhos arregalados.",
+			"narration": "Ano dois mil. Muita gente achou que os computadores iam parar."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-1.png",
+			"tela": "O ano com dois números",
+			"fundo": "Quadro-negro com 9 e 9 grandes, joaninha apontando.",
+			"character": {
+				"pose": "apontando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Quadro-negro com 9 e 9 grandes, joaninha apontando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Programas guardavam o ano com dois números. Noventa e nove, por exemplo."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-2.png",
+			"tela": "Economizar espaço",
+			"fundo": "Armário de arquivos minúsculo e uma etiqueta de preço alto em cima da memória do computador antigo.",
+			"character": {
+				"pose": "pensando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Armário de arquivos minúsculo e uma etiqueta de preço alto em cima da memória do computador antigo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-right",
+			"narration": "Era para economizar espaço. Memória era cara. Ninguém achava que ia durar."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-3.png",
+			"tela": "Depois do 99, vem o 00",
+			"fundo": "Tela de computador antigo trocando 99 por 00, calendário voltando para o início do século passado.",
+			"character": {
+				"pose": "surpresa",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Tela de computador antigo trocando 99 por 00, calendário voltando para o início do século passado. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Mas depois do noventa e nove vem zero zero. O computador podia ler mil novecentos."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-4.png",
+			"tela": "O odômetro que volta ao zero",
+			"fundo": "Painel de carro com odômetro todo em noves virando todo em zeros.",
+			"character": {
+				"pose": "apontando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Painel de carro com odômetro todo em noves virando todo em zeros. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "É o odômetro do carro: passou do máximo, volta ao zero."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-5.png",
+			"tela": "Corrida contra o relógio",
+			"fundo": "Escritório cheio de pessoas revisando linhas de código sob um relógio gigante, joaninha com cara de determinada.",
+			"character": {
+				"pose": "brava",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: brava. Fundo: Escritório cheio de pessoas revisando linhas de código sob um relógio gigante, joaninha com cara de determinada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-left",
+			"narration": "Milhares de profissionais passaram anos revisando código, antes da virada."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-milenio-009/cena-6.png",
+			"tela": "Virou o ano. E nada explodiu",
+			"fundo": "Fogos de artifício sobre a cidade e um computador funcionando normal, joaninha aliviada.",
+			"character": {
+				"pose": "aliviada",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Fogos de artifício sobre a cidade e um computador funcionando normal, joaninha aliviada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-out",
+			"narration": "Virou o ano, e os problemas foram pequenos e passageiros. Parecia exagero. Era prevenção."
+		},
+		{
+			"type": "outro",
+			"title": "Prevenção que funciona parece *exagero*.",
+			"subtitle": "Segue @bugdeproducao",
+			"narration": "Quando a prevenção funciona, parece exagero. Segue o Bug de Produção."
+		}
+	]
+}

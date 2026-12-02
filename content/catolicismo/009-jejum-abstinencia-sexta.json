@@ -1,0 +1,85 @@
+{
+  "id": "jejum-sexta-009",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 6: jejum e abstinência às sextas",
+  "fontes": [
+    "Código de Direito Canônico, cân. 1250 (dias penitenciais: todas as sextas-feiras do ano e o tempo da Quaresma), cân. 1251 (abstinência às sextas; abstinência e jejum na Quarta-feira de Cinzas e na Sexta-feira da Paixão), cân. 1252 (idade: 14 anos / 18 a 59) — vatican.va, a confirmar",
+    "Catecismo da Igreja Católica §1434 (penitência: jejum, oração e esmola), §1438 e §2043 (quinto preceito: jejum e abstinência nos dias estabelecidos) — a confirmar",
+    "CNBB: norma sobre a substituição da abstinência fora da Quaresma — a confirmar",
+    "Paulo VI, Constituição Apostólica Paenitemini (1966) — a confirmar, só apoio",
+    "Código de Direito Canônico, cân. 1253 (a conferência dos bispos pode substituir a abstinência por outra penitência): base da cena 5; CIC 1438 ('cada sexta-feira em memória da morte do Senhor'): base da cena 2"
+  ],
+  "revisar": "SENTINELA CONFERIR (tema sensível a erro de regra): (a) cân. 1250: todas as sextas e a Quaresma são dias penitenciais; (b) cân. 1251: abstinência de carne (ou outro alimento, a critério da conferência dos bispos) em todas as sextas, salvo solenidade; abstinência E jejum na Quarta-feira de Cinzas e na Sexta-feira da Paixão; (c) fala: 'fora da Quaresma, pode-se trocar por outra penitência, como a caridade': conferir a norma da CNBB; (d) idades (14 e 18 a 59) NÃO estão na fala; (e) 'não é dieta': tom editorial, apoiado no CIC §1434 e §2043; (f) 'foi numa sexta-feira que Jesus morreu na cruz': Evangelhos. Não incluí dispensas (doentes, etc.). Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Cena 5 depende do cân. 1253 (conferência dos bispos pode substituir a abstinência); norma da CNBB só vista por matérias, falta o documento. Cena 2 tem fonte direta: CIC 1438. Jejum obriga adultos (cân. 1252, 18 a 59).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "Por que não comer *carne na sexta*?",
+      "src": "media/catolicismo/jejum-sexta-009/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, mesa de jantar simples com peixe, legumes e pão; Lia olhando o prato com curiosidade e Vovó Rosa servindo com carinho; luz dourada quente.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, mesa de jantar simples com peixe, legumes e pão; Lia olhando o prato com curiosidade e Vovó Rosa servindo com carinho; luz dourada quente. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Por que muitos católicos não comem carne na sexta-feira?"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-1.png",
+      "tela": "Dia de penitência",
+      "fundo": "Calendário com a sexta-feira destacada em roxo e uma cruz simples ao lado, luz suave.",
+      "imagem_prompt": "Calendário com a sexta-feira destacada em roxo e uma cruz simples ao lado, luz suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Para a Igreja, toda sexta-feira é um dia de penitência."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-2.png",
+      "tela": "Por que a sexta?",
+      "fundo": "Cruz de madeira numa colina ao entardecer, sem figuras, céu dourado; estilo 3D chibi.",
+      "imagem_prompt": "Cruz de madeira numa colina ao entardecer, sem figuras, céu dourado; estilo 3D chibi. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Porque foi numa sexta-feira que Jesus morreu na cruz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-3.png",
+      "tela": "A abstinência",
+      "fundo": "Prato com peixe e legumes ao lado de um prato de carne riscado com um X delicado, mesa de madeira.",
+      "imagem_prompt": "Prato com peixe e legumes ao lado de um prato de carne riscado com um X delicado, mesa de madeira. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "A regra mais conhecida é a abstinência de carne."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-4.png",
+      "tela": "Na Quaresma",
+      "fundo": "Calendário roxo da Quaresma com a Quarta-feira de Cinzas e a Sexta-feira Santa destacadas em dourado.",
+      "imagem_prompt": "Calendário roxo da Quaresma com a Quarta-feira de Cinzas e a Sexta-feira Santa destacadas em dourado. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "Na Quarta-feira de Cinzas e na Sexta-feira Santa, há também jejum, para os adultos."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-5.png",
+      "tela": "Fora da Quaresma",
+      "fundo": "Dois pratos: um de verduras e uma sacola de comida sendo entregue a alguém em silhueta; luz dourada.",
+      "imagem_prompt": "Dois pratos: um de verduras e uma sacola de comida sendo entregue a alguém em silhueta; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Em outras sextas, pode-se trocar por outra penitência, como a caridade."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/jejum-sexta-009/cena-6.png",
+      "tela": "Não é dieta",
+      "fundo": "Lia e Vovó Rosa de mãos dadas diante de uma mesa simples; Vovó apontando para o coração com um sorriso.",
+      "imagem_prompt": "Lia e Vovó Rosa de mãos dadas diante de uma mesa simples; Vovó apontando para o coração com um sorriso. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Não é dieta nem superstição: é oferecer um pequeno sacrifício por amor."
+    },
+    {
+      "type": "outro",
+      "title": "Um pequeno sacrifício, *por amor*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "Pouco na mesa, muito no coração.",
+      "tela": "Um pequeno sacrifício, por amor"
+    }
+  ]
+}

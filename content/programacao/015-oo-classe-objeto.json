@@ -1,0 +1,110 @@
+{
+  "id": "oo-classe-objeto-015",
+  "niche": "programacao",
+  "title": "Classe e objeto: a forma e o bolo",
+  "fontes": [
+    "Oracle, The Java Tutorials, 'Lesson: Object-Oriented Programming Concepts' (docs.oracle.com/javase/tutorial/java/concepts/) — link a confirmar",
+    "Python docs, 'Classes' (docs.python.org/3/tutorial/classes.html) — link a confirmar",
+    "Gamma, Helm, Johnson e Vlissides, 'Design Patterns: Elements of Reusable Object-Oriented Software' (1994), cap. 1 — consulta em livro; trecho a confirmar"
+  ],
+  "revisar": "O QUE UM SÊNIOR PODERIA CONTESTAR: (a) em linguagens baseadas em protótipos (JavaScript) e em objetos criados sem classe, 'objeto vem de uma classe' é simplificação; (b) 'cada objeto guarda os seus próprios dados' vale para estado de instância; dados estáticos/de classe são compartilhados (a fala não afirma o contrário, mas o 'não afeta os outros' deve ser lido assim); (c) a analogia da forma de bolo é a clássica 'molde x produto': deixa de fora comportamento (métodos), que a cena 4 não cobre. Lição 'classe é molde, objeto é o que você usa' é editorial. Mini-série 'Orientação a Objetos com a joaninha' (014-016). Molde do 008b/012. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01): a classe define quais atributos existem (formato, tamanho, sabor); cada objeto tem o seu valor. A fala antiga dizia que a classe descreve 'ingredientes' e depois cada bolo tinha ingredientes diferentes, o que contradizia a analogia (a forma não decide o sabor).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Classe e objeto: *a forma e o bolo*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha olhando duas coisas na mesa: uma forma de bolo vazia e um bolo pronto, sem saber qual é qual.",
+      "narration": "Classe e objeto não são a mesma coisa. Sabe a diferença?",
+      "src": "media/programacao/oo-classe-objeto-015/cena-0.png"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-1.png",
+      "tela": "A forma não é o bolo",
+      "fundo": "Joaninha cozinheira apontando para uma forma de bolo vazia sobre a bancada.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha cozinheira apontando para uma forma de bolo vazia sobre a bancada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Imagina uma forma de bolo. Ela não é bolo. É o molde."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-2.png",
+      "tela": "Classe = a forma",
+      "fundo": "A forma de bolo brilhando com um balão de pensamento mostrando formato, tamanho e sabor.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: A forma de bolo brilhando com um balão de pensamento mostrando formato, tamanho e sabor. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Classe é a forma: descreve o que todo bolo tem: formato, tamanho e sabor."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-3.png",
+      "tela": "Objeto = cada bolo",
+      "fundo": "Três bolos saindo da mesma forma: chocolate, cenoura e morango, joaninha surpresa.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Três bolos saindo da mesma forma: chocolate, cenoura e morango, joaninha surpresa. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Cada bolo que sai da forma é um objeto. Um de chocolate, outro de cenoura."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-4.png",
+      "tela": "Mesma forma, dados diferentes",
+      "fundo": "Os bolos lado a lado com etiquetas de sabor diferentes, joaninha apontando.",
+      "character": {
+        "pose": "apontando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Os bolos lado a lado com etiquetas de sabor diferentes, joaninha apontando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Mesma forma, bolos diferentes. Cada objeto guarda os seus próprios dados."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-5.png",
+      "tela": "Um bolo comido não afeta os outros",
+      "fundo": "Um bolo com uma fatia faltando e os outros dois intactos, a forma limpa ao fundo.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Um bolo com uma fatia faltando e os outros dois intactos, a forma limpa ao fundo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "E comer um bolo não estraga a forma nem os outros bolos."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-classe-objeto-015/cena-6.png",
+      "tela": "Molde x o que você usa",
+      "fundo": "Joaninha comemorando com a forma em uma mão e um bolo na outra.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha comemorando com a forma em uma mão e um bolo na outra. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Classe é o molde. Objeto é o que você realmente usa."
+    },
+    {
+      "type": "outro",
+      "title": "Agora você sabe a diferença.",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Agora você sabe a diferença. Segue o Bug de Produção."
+    }
+  ],
+  "voice": "chatterbox:fenrir"
+}

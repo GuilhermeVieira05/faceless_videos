@@ -1,0 +1,107 @@
+{
+	"id": "bug-2038-010",
+	"niche": "programacao",
+	"title": "Bug de 2038: o relógio que dá a volta",
+	"fontes": [
+		"The Open Group, POSIX 'Seconds Since the Epoch' (pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap04.html#tag_04_16) — link a confirmar",
+		"Documentação do kernel Linux sobre a transição do tempo de 32 para 64 bits (kernel.org/doc) — link a confirmar"
+	],
+	"revisar": "CONFIRMAR: (a) contagem em segundos desde 1/01/1970 (POSIX); (b) o limite do contador de 32 bits com sinal estoura em 19/01/2038 (a fala diz só 'janeiro de 2038') e dá a volta para dezembro de 1901 (a fala diz 1901); (c) 'sistemas novos já usam contador bem maior' (64 bits; não citei quantos anos duram); (d) 'máquinas antigas e esquecidas' é o risco apontado em geral, sem caso real citado. Lição 'prazo conhecido não é desculpa' é editorial. Molde do 008b (aprovado). Fala sem sigla soletrada; poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem (ver 008b). Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01): 2^31-1 segundos desde 1/01/1970 = 19/01/2038 03:14:07 UTC; o próximo valor volta a 13/12/1901 (calculado); POSIX define o Epoch (1/01/1970, UTC); doc do kernel Linux confirma estouro em 2038 em arquiteturas de 32 bits.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Bug de 2038: *o relógio que dá a volta*",
+			"character": {
+				"pose": "surpresa",
+				"lado": "direita"
+			},
+			"fundo": "Relógio de parede gigante girando para trás sobre uma sala de servidores, joaninha assustada.",
+			"narration": "Em janeiro de 2038, muito computador pode achar que estamos em 1901."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-1.png",
+			"tela": "Contando segundos",
+			"fundo": "Joaninha com um cronômetro gigante ao lado de um calendário de 1970.",
+			"character": {
+				"pose": "apontando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha com um cronômetro gigante ao lado de um calendário de 1970. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Computadores contam o tempo em segundos, desde primeiro de janeiro de 1970."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-2.png",
+			"tela": "Um contador com limite",
+			"fundo": "Visor de contador com poucos dígitos, joaninha olhando de perto.",
+			"character": {
+				"pose": "pensando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Visor de contador com poucos dígitos, joaninha olhando de perto. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-right",
+			"narration": "Em muitos sistemas antigos, esse contador tem um limite."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-3.png",
+			"tela": "O contador estoura",
+			"fundo": "Visor de contador todo em noves piscando e voltando ao início.",
+			"character": {
+				"pose": "surpresa",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Visor de contador todo em noves piscando e voltando ao início. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Em janeiro de 2038, esse limite estoura. E o contador dá a volta."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-4.png",
+			"tela": "Como o odômetro do carro",
+			"fundo": "Painel de carro com odômetro virando de noves para zeros.",
+			"character": {
+				"pose": "apontando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Painel de carro com odômetro virando de noves para zeros. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "É o odômetro do carro: passou do máximo, volta lá pro começo."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-5.png",
+			"tela": "Máquinas esquecidas",
+			"fundo": "Equipamentos antigos empoeirados num canto, com luzes piscando, joaninha de braços cruzados.",
+			"character": {
+				"pose": "brava",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: brava. Fundo: Equipamentos antigos empoeirados num canto, com luzes piscando, joaninha de braços cruzados. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-left",
+			"narration": "O risco está em máquinas antigas e esquecidas, que ninguém atualiza."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/bug-2038-010/cena-6.png",
+			"tela": "Já existe a correção",
+			"fundo": "Servidor novo brilhando ao lado de um contador com muitos dígitos, joaninha aliviada.",
+			"character": {
+				"pose": "aliviada",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Servidor novo brilhando ao lado de um contador com muitos dígitos, joaninha aliviada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-out",
+			"narration": "Os sistemas novos já usam um contador bem maior. Falta atualizar os antigos."
+		},
+		{
+			"type": "outro",
+			"title": "Prazo conhecido *não é desculpa*.",
+			"subtitle": "Segue @bugdeproducao",
+			"narration": "Prazo conhecido não é desculpa. Atualize antes. Segue o Bug de Produção."
+		}
+	]
+}

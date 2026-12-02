@@ -2,7 +2,7 @@ id,nicho,tema,criado_em,status,postado_em,plataformas,link,views_7d,retencao,seg
 ts-any-001,programacao,Para de usar any no TypeScript,2026-11-23,render de teste (sem voz),,,,,,,Primeiro vídeo de teste do projeto
 js-promise-all-002,programacao,await em sequência vs Promise.all,2026-11-23,renderizado,,,,,,,Gancho reescrito em 2026-11-28
 observer-003,programacao,Padrão de projeto Observer,2026-11-23,renderizado,,,,,,,Trocar por caso real seu; gancho reescrito em 2026-11-28
-idempotencia-filas-004,programacao,Idempotência em filas,2026-11-23,postado,,,,,,,Trocar por caso real seu
+idempotencia-filas-004,programacao,Idempotência em filas,2026-11-23,postado,2026-11-28,tiktok;youtube-shorts,https://www.tiktok.com/@bugdeproducao/video/7713246316935269 | https://youtube.com/shorts/Jei_WnuxGT8,,,,TikTok 0 views em 29/11 (conta nova). Short publicado no YouTube em 29/11 como teste. Trocar por caso real seu
 bug-bissexto-006,programacao,Bug de produção #1: ano bissexto derrubou o Azure,2026-11-28,renderizado,,,,,,,Conferir fatos no post-mortem da Microsoft
 ts-nullish-005,programacao,|| x ?? no TypeScript,2026-11-23,roteiro pronto,,,,,,,
 en-i-agree-001,ingles,I am agree x I agree,2026-11-23,roteiro pronto,,,,,,,Revisar frases no dicionário
@@ -10,3 +10,37 @@ en-looking-forward-002,ingles,Estou ansioso: looking forward to,2026-11-23,rotei
 en-years-old-003,ingles,I have 25 years x I'm 25 years old,2026-11-23,roteiro pronto,,,,,,,Revisar frases no dicionário
 en-actually-004,ingles,Actually não é atualmente,2026-11-23,roteiro pronto,,,,,,,Revisar frases no dicionário
 en-explain-to-me-005,ingles,Explain me x Explain to me,2026-11-23,roteiro pronto,,,,,,,Revisar frases no dicionário
+idempotencia-filas-007,programacao,Idempotência em filas (v2),2026-11-29,renderizado,,,,,,,v2 do 004 para teste de estrutura (0 views no 004); v2 enxuta, voz +18%: mp4 37,1s 16,2MB; -upload crf26 7,2MB; dentro da meta; enxugado p/ ~40 s (aprovado)
+joana-darc-ep1-blender,catolicismo,"Santa Joana d'Arc 1 (Blender 2.5D, abertura C)",2026-11-29,agendado,2026-12-01 e 2026-12-03,youtube-shorts;tiktok,YT https://youtube.com/shorts/cwVIP7qkj98 (01/12 19:00) | TikTok 03/12 19:00,,,,"68,5 s; teste A/B de estilo: YouTube dia 1, TikTok dia 3"
+joana-darc-ep1-parada,catolicismo,Santa Joana d'Arc 1 (imagem parada 3D chibi),2026-11-29,agendado,2026-12-01 e 2026-12-03,tiktok;youtube-shorts,TikTok 01/12 19:00 | YT https://youtube.com/shorts/do-SAKXVOG8 (03/12 19:00),,,,"68,5 s; teste A/B de estilo"
+joana-darc-ep2-blender,catolicismo,Santa Joana d'Arc 2 (Blender 2.5D),2026-11-29,agendado,2026-12-02 e 2026-12-04,youtube-shorts;tiktok,YT https://youtube.com/shorts/QB7ycLWpW5w (02/12 19:00) | TikTok 04/12 19:00,,,,"73,3 s; teste A/B de estilo"
+joana-darc-ep2-parada,catolicismo,Santa Joana d'Arc 2 (imagem parada 3D chibi),2026-11-29,agendado,2026-12-02 e 2026-12-04,tiktok;youtube-shorts,TikTok 02/12 19:00 | YT https://youtube.com/shorts/2IEr3LJBWDA (04/12 19:00),,,,"73,3 s; teste A/B de estilo"
+s3-queda-008,programacao,Bug de Produção: queda do S3 em 2017 (o serviço caiu),2026-12-01,descartado,,,,,,,Substituído pelo 008b (versão curta); o Guilherme achou lento
+s3-queda-008b,programacao,Bug de Produção: S3 2017 (versão curta do 008),2026-12-01,agendado,2026-12-01,tiktok;youtube-shorts,YT https://youtube.com/shorts/u1s9kdLk8gc (01/12 21:00) | TikTok @bugdeproducao 01/12 21:00,,,,"Aprovado em 01/12; voz clone Chatterbox do Fenrir (Gemini-TTS tem cota 10/dia); agendado 21:00 GMT-3; arquivo out/programacao/s3-queda-008b.mp4 (35,2 s); agendado e confirmado nos dois painéis"
+bug-milenio-009,programacao,Bug de Produção: Bug do Milênio,2026-12-01,roteiro pronto,,,,,,,Lote 009-013 no molde do 008b; fatos a confirmar no revisar
+bug-2038-010,programacao,Bug de Produção: Bug de 2038,2026-12-01,roteiro pronto,,,,,,,Lote 009-013
+therac-25-011,programacao,Bug de Produção: Therac-25,2026-12-01,roteiro pronto,,,,,,,Tema sensível; sem humor; conferir mortes
+ariane-5-012,programacao,Bug de Produção: Ariane 5,2026-12-01,agendado,2026-12-02,tiktok;youtube-shorts,YT https://youtube.com/shorts/SLMXMl1YlhU (02/12 12:30) | TikTok @bugdeproducao 02/12 12:30,,,,Voz clone Chatterbox (Fenrir); 38 s; teste de horário: S3 21h vs Ariane 12h30
+knight-capital-013,programacao,Bug de Produção: Knight Capital 2012,2026-12-01,roteiro pronto,,,,,,,Conferir valor (440 x 460 mi)
+sinal-da-cruz-004,catolicismo,Por que a Igreja faz isso? 1: o sinal da cruz (Crônicas da Fé),2026-12-01,agendado,2026-12-02,tiktok;youtube-shorts,YT https://youtube.com/shorts/TZUsJyu6G98 (02/12 16:00) | TikTok @cronicasdafeserie 02/12 16:00,,,,Sentinela aprovou (ajustes aplicados); imagens não geradas; elenco Lia e Vovó Rosa
+agua-benta-005,catolicismo,Por que a Igreja faz isso? 2: a água benta (Crônicas da Fé),2026-12-01,agendado,2026-12-03,tiktok;youtube-shorts,YT https://youtube.com/shorts/-GDYrM1HZQI (03/12 16:00) | TikTok @cronicasdafeserie 03/12 16:00,,,,Sentinela aprovou (ajustes aplicados); imagens não geradas; Lia e Vovó Rosa
+oo-pilares-014,programacao,Orientação a objetos: os 4 pilares (joaninha),2026-12-02,agendado,2026-12-03,tiktok;youtube-shorts,YT https://youtube.com/shorts/F_DB2QT_onw (03/12 21:00) | TikTok @bugdeproducao 03/12 21:00,,,,Mini-série OO 014-016; ver revisar
+oo-classe-objeto-015,programacao,Orientação a objetos: classe x objeto,2026-12-02,agendado,2026-12-03,tiktok;youtube-shorts,YT https://youtube.com/shorts/mK3YbBpw0Lg (03/12 12:30) | TikTok @bugdeproducao 03/12 12:30,,,,Mini-série OO 014-016
+oo-heranca-composicao-016,programacao,Orientação a objetos: herança x composição,2026-12-02,roteiro pronto,,,,,,,Mini-série OO 014-016; conferir item do Effective Java
+gitlab-banco-017,programacao,GitLab 2017: banco apagado no servidor errado (caso real),2026-12-02,roteiro pronto,,,,,,,Lote A; checar fatos; Sentinela para fatos
+sonda-marte-018,programacao,Sonda de Marte perdida por uma unidade (caso real),2026-12-02,roteiro pronto,,,,,,,Lote A; checar fatos
+dica-git-reflog-019,programacao,Dica: recuperar commit com reflog,2026-12-02,roteiro pronto,,,,,,,Lote A; testar comandos
+dica-sql-delete-020,programacao,Dica: consultar antes de apagar no SQL,2026-12-02,roteiro pronto,,,,,,,Lote A; testar SQL
+cache-geladeira-021,programacao,Cache explicado: a geladeira,2026-12-02,roteiro pronto,,,,,,,Lote A; conceito
+indice-banco-022,programacao,Índice de banco: o índice do livro,2026-12-02,roteiro pronto,,,,,,,Lote A; conceito
+ia-replit-banco-023,programacao,IA apagou o banco de produção (caso Replit),2026-12-02,roteiro pronto,,,,,,,Lote A; checar fatos nas matérias
+ia-alucinacao-024,programacao,IA inventou casos na Justiça (alucinação),2026-12-02,roteiro pronto,,,,,,,Lote A; checar fatos (Mata v. Avianca)
+genuflexao-006,catolicismo,Por que a Igreja faz isso? 3: genuflexão (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Lote B; para Sentinela
+incenso-007,catolicismo,Por que a Igreja faz isso? 4: incenso (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Lote B; para Sentinela
+cinzas-008,catolicismo,Por que a Igreja faz isso? 5: cinzas e Quaresma (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Lote B; para Sentinela
+jejum-sexta-009,catolicismo,Por que a Igreja faz isso? 6: jejum e abstinência (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Lote B; para Sentinela
+santa-bakhita-010,catolicismo,Série Santos: Santa Josefina Bakhita,2026-12-02,roteiro pronto,,,,,,,Lote B; de memória; ficha de fontes pendente
+sao-maximiliano-kolbe-011,catolicismo,Série Santos: São Maximiliano Kolbe,2026-12-02,roteiro pronto,,,,,,,Lote B; de memória; ficha de fontes pendente
+advento-012,catolicismo,Tempos da Igreja 1: o Advento (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Minissérie Tempos da Igreja; para Sentinela; prazo (Advento em curso)
+natal-013,catolicismo,Tempos da Igreja 2: o Natal (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Manjedoura vazia; para Sentinela; prazo 25/12
+epifania-014,catolicismo,Tempos da Igreja 3: a Epifania e os Magos (Crônicas da Fé),2026-12-02,roteiro pronto,,,,,,,Magos humanos; CNBB data a confirmar; prazo janeiro

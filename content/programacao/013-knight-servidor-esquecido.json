@@ -1,0 +1,106 @@
+{
+	"id": "knight-capital-013",
+	"niche": "programacao",
+	"title": "Bug da corretora: o servidor esquecido",
+	"fontes": [
+		"SEC, 'In the Matter of Knight Capital Americas LLC', Release nº 34-70694, 16/10/2013 (sec.gov/litigation/admin/2013/34-70694.pdf) — link a confirmar"
+	],
+	"revisar": "CONFIRMAR na ordem da SEC: (a) 1/08/2012, atualização manual em oito servidores, um ficou com o código antigo (Power Peg, adormecido, reativado); (b) perda: o Guilherme citou US$ 440 mi, a ordem da SEC fala em mais de US$ 460 mi: por isso a fala diz 'mais de 400 milhões de dólares'; confirmar o número antes de render; (c) '45 minutos'; (d) 'precisou de socorro para sobreviver' (a empresa levantou capital emergencial; confirmar); (e) falta de controles/botão de emergência (conclusões da SEC). Não falo a sigla da SEC. Analogia das sete cozinhas é do canal. Molde do 008b (aprovado). Fala sem sigla soletrada; poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem (ver 008b). Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01, ordem da SEC 34-70694 aberta): perda de mais de US$ 460 milhões (a ordem diz '$460 million'; o US$ 440 mi vem de outra fonte, não da SEC); 1/08/2012; ~45 minutos; oito servidores, um sem o código novo; Power Peg (desativado em 2003); sem segunda pessoa para conferir e sem procedimento escrito. A SEC diz só 'net capital problems'; 'socorro' não está na ordem, por isso saiu.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Bug da corretora: *o servidor esquecido*",
+			"character": {
+				"pose": "surpresa",
+				"lado": "direita"
+			},
+			"fundo": "Painel de bolsa de valores com números vermelhos piscando e uma fileira de oito servidores, um deles em vermelho; joaninha suando.",
+			"narration": "Mais de 460 milhões de dólares de prejuízo, em 45 minutos de erro. Por um servidor esquecido."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-1.png",
+			"tela": "Atualização na mão",
+			"fundo": "Joaninha atualizando oito servidores em fila, um a um, com uma prancheta.",
+			"character": {
+				"pose": "apontando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha atualizando oito servidores em fila, um a um, com uma prancheta. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Em 2012, a Knight atualizou oito servidores. Na mão, um por um."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-2.png",
+			"tela": "Um ficou de fora",
+			"fundo": "Fileira de servidores verdes com um em vermelho, esquecido no fim.",
+			"character": {
+				"pose": "surpresa",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Fileira de servidores verdes com um em vermelho, esquecido no fim. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-right",
+			"narration": "Só que um dos oito ficou com o código antigo."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-3.png",
+			"tela": "Sete cozinhas e a oitava",
+			"fundo": "Oito cozinhas com a mesma receita nova, e a última ainda com a receita antiga.",
+			"character": {
+				"pose": "pensando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Oito cozinhas com a mesma receita nova, e a última ainda com a receita antiga. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Como trocar a receita em sete cozinhas e esquecer a oitava."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-4.png",
+			"tela": "O código velho acordou",
+			"fundo": "Servidor velho com monstrinho adormecido acordando e apertando botões de comprar e vender.",
+			"character": {
+				"pose": "brava",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: brava. Fundo: Servidor velho com monstrinho adormecido acordando e apertando botões de comprar e vender. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "O código velho, adormecido, acordou. E começou a comprar e vender sem parar."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-5.png",
+			"tela": "45 minutos",
+			"fundo": "Relógio gigante e um cofre vazando moedas, joaninha chorando.",
+			"character": {
+				"pose": "chorando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Relógio gigante e um cofre vazando moedas, joaninha chorando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-out",
+			"narration": "Em 45 minutos, acumulou posições que viraram uma fortuna perdida, e ficou com problemas de capital."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/knight-capital-013/cena-6.png",
+			"tela": "Sem freio e sem conferência",
+			"fundo": "Joaninha apertando um botão grande de emergência e conferindo uma lista de verificação.",
+			"character": {
+				"pose": "aliviada",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha apertando um botão grande de emergência e conferindo uma lista de verificação. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Faltaram controles para frear as ordens e uma segunda pessoa para conferir a atualização."
+		},
+		{
+			"type": "outro",
+			"title": "Atualização manual é *aposta*.",
+			"subtitle": "Segue @bugdeproducao",
+			"narration": "Atualização manual é aposta. Automatize e confira. Segue o Bug de Produção."
+		}
+	]
+}

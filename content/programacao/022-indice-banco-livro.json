@@ -1,0 +1,110 @@
+{
+  "id": "indice-banco-022",
+  "niche": "programacao",
+  "title": "Índice de banco: o índice do livro",
+  "fontes": [
+    "PostgreSQL, documentação: 'Indexes' (postgresql.org/docs/current/indexes.html) — a confirmar",
+    "Use The Index, Luke (use-the-index-luke.com), Markus Winand — a confirmar"
+  ],
+  "revisar": "CONCEITO COM ANALOGIA (sem caso real). CHECAR: (a) sem índice o banco pode ler a tabela inteira (varredura completa); o otimizador pode escolher assim mesmo em tabelas pequenas; (b) índice ocupa espaço e deixa INSERT/UPDATE/DELETE mais lentos; (c) código CREATE INDEX roda no PostgreSQL e no MySQL (testar). Não citei tempos. O QUE UM SÊNIOR PODERIA CONTESTAR: índice só ajuda se o filtro o usar (ordem de colunas, funções sobre a coluna, baixa seletividade); 'indexe o que você consulta' é regra de partida, não absoluta; falta citar EXPLAIN. Fala evita termos em inglês e siglas. Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  ETAPA 2026-12-02: REVISÃO fatos/analogia (Pena): ajustei 'lê' para 'pode ler' (o otimizador pode escolher varredura mesmo com índice, e em tabela pequena ela é mais barata). Analogia índice remissivo do livro é a clássica e fiel (índice ordenado aponta para a posição). CREATE INDEX conferido na sintaxe padrão; testar em sqlite3 antes de render (não testei).",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Mesma consulta: *segundos ou milissegundos*?",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha entre dois relógios, um com ponteiro lento e outro ultrarrápido, e uma tabela enorme atrás dela.",
+      "narration": "Mesma consulta, segundos ou um instante. A diferença: o índice.",
+      "src": "media/programacao/indice-banco-022/cena-0.png",
+      "tela": "Mesma consulta: segundos ou milissegundos?"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/indice-banco-022/cena-1.png",
+      "tela": "Sem índice",
+      "fundo": "Joaninha percorrendo uma tabela gigante linha por linha com uma lanterna, cansada.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Joaninha percorrendo uma tabela gigante linha por linha com uma lanterna, cansada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Sem índice, o banco pode ler a tabela inteira, linha por linha."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/indice-banco-022/cena-2.png",
+      "tela": "Como achar uma palavra",
+      "fundo": "Joaninha virando as páginas de um livro grosso sem fim, procurando uma palavra.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Joaninha virando as páginas de um livro grosso sem fim, procurando uma palavra. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "É como procurar uma palavra num livro lendo todas as páginas."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/indice-banco-022/cena-3.png",
+      "tela": "Com índice",
+      "fundo": "Joaninha abrindo o índice no fim do livro e apontando para o número da página.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha abrindo o índice no fim do livro e apontando para o número da página. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Com índice, ele vai direto à página, igual ao índice no fim do livro."
+    },
+    {
+      "type": "code",
+      "label": "Criando o índice",
+      "tone": "good",
+      "filename": "indice.sql",
+      "code": "CREATE INDEX idx_clientes_email\nON clientes (email);",
+      "highlight": [
+        1,
+        2
+      ],
+      "narration": "Crie o índice na coluna que você mais usa para buscar."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/indice-banco-022/cena-5.png",
+      "tela": "O preço",
+      "fundo": "Uma balança com o livro de índice de um lado e uma pilha de papel extra do outro, joaninha avaliando.",
+      "character": {
+        "pose": "cintura",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: cintura. Fundo: Uma balança com o livro de índice de um lado e uma pilha de papel extra do outro, joaninha avaliando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Mas tem custo: ocupa espaço e deixa a escrita um pouco mais lenta."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/indice-banco-022/cena-6.png",
+      "tela": "Nem tudo",
+      "fundo": "Joaninha apontando para três colunas marcadas entre muitas colunas apagadas.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha apontando para três colunas marcadas entre muitas colunas apagadas. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Por isso, indexe o que você consulta, não tudo."
+    },
+    {
+      "type": "outro",
+      "title": "Índice certo é *velocidade*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Índice certo é velocidade. Índice demais é peso. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "oo-pilares-014",
+  "niche": "programacao",
+  "title": "Orientação a objetos: os 4 pilares",
+  "fontes": [
+    "Oracle, The Java Tutorials, 'Lesson: Object-Oriented Programming Concepts' (docs.oracle.com/javase/tutorial/java/concepts/) — link a confirmar",
+    "Gamma, Helm, Johnson e Vlissides, 'Design Patterns: Elements of Reusable Object-Oriented Software' (1994), cap. 1 — consulta em livro; trecho a confirmar",
+    "Grady Booch, 'Object-Oriented Analysis and Design with Applications' (modelo de objetos: abstração, encapsulamento, modularidade, hierarquia) — a confirmar"
+  ],
+  "revisar": "O QUE UM SÊNIOR PODERIA CONTESTAR: (a) 'quatro pilares' é convenção de ensino; Booch lista outros elementos e muitos autores falam em três (sem abstração) ou discutem se herança é pilar; (b) abstração x encapsulamento se confundem: usei 'ignorar como funciona por dentro' para abstração e 'proteger os dados' para encapsulamento; (c) analogia do celular novo para herança é aproximada: herança é relação 'é um', não 'versão nova'; evitei Animal/Cachorro por pedido; (d) polimorfismo com a tomada = mesma interface, comportamentos diferentes (em tipos/linguagens varia: subtipo, interface); (e) a fala não cita linguagem. Lição 'se explica com tomada e controle remoto, entendeu' é editorial. Mini-série 'Orientação a Objetos com a joaninha' (014-016). Molde do 008b/012. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01): Booch define 4 elementos principais (abstração, encapsulamento, modularidade, hierarquia), NÃO os 4 pilares populares; o tutorial da Oracle trata de encapsulamento e herança, mas não lista polimorfismo nem abstração como pilares. Então nenhuma das fontes sustenta '4 pilares' como cânone: é convenção de ensino (a fala não atribui a ninguém). Herança trocada de 'versão nova' para 'é um tipo de' (relação é-um).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Orientação a objetos: *os 4 pilares*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha de terno e gravata numa sala de entrevista, com um recrutador de silhueta do outro lado da mesa, olhando assustada.",
+      "narration": "Quatro palavras que todo dev ouve em entrevista. Você sabe quais?",
+      "src": "media/programacao/oo-pilares-014/cena-0.png"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-1.png",
+      "tela": "Abstração: o controle remoto",
+      "fundo": "Joaninha com um controle remoto gigante apontando para uma TV, ignorando a bagunça de fios lá dentro.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha com um controle remoto gigante apontando para uma TV, ignorando a bagunça de fios lá dentro. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Abstração: você aperta o botão da TV e ignora o que acontece lá dentro."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-2.png",
+      "tela": "Encapsulamento: o caixa eletrônico",
+      "fundo": "Caixa eletrônico com um cofre trancado por trás; a joaninha saca dinheiro pela fenda.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Caixa eletrônico com um cofre trancado por trás; a joaninha saca dinheiro pela fenda. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Encapsulamento: o caixa eletrônico deixa você sacar, mas ninguém mexe no cofre."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-3.png",
+      "tela": "No código: dados protegidos",
+      "fundo": "Um objeto em forma de caixinha com um cadeado e uma janelinha de onde saem só alguns botões.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Um objeto em forma de caixinha com um cadeado e uma janelinha de onde saem só alguns botões. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "No código, o objeto esconde os dados e só libera o que precisa."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-4.png",
+      "tela": "Herança: o smartphone",
+      "fundo": "Um celular simples e um smartphone lado a lado, com o smartphone ganhando uma câmera extra.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Um celular simples e um smartphone lado a lado, com o smartphone ganhando uma câmera extra. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Herança: o smartphone é um tipo de celular. Já nasce com tudo dele, e acrescenta mais."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-5.png",
+      "tela": "Polimorfismo: a mesma tomada",
+      "fundo": "Uma tomada na parede ligada a geladeira, TV e carregador, cada um fazendo uma coisa diferente.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Uma tomada na parede ligada a geladeira, TV e carregador, cada um fazendo uma coisa diferente. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Polimorfismo: você liga na mesma tomada, e cada aparelho faz o seu trabalho."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-pilares-014/cena-6.png",
+      "tela": "Explicou com exemplo? *Entendeu*",
+      "fundo": "Joaninha de terno aliviada, apertando a mão do recrutador, com uma tomada e um controle remoto na mesa.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha de terno aliviada, apertando a mão do recrutador, com uma tomada e um controle remoto na mesa. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Decorar não basta. Se você explica com tomada e controle remoto, você entendeu."
+    },
+    {
+      "type": "outro",
+      "title": "Entendeu de verdade?",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Entendeu de verdade? Segue o Bug de Produção."
+    }
+  ],
+  "voice": "chatterbox:fenrir"
+}

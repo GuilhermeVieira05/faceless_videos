@@ -1,0 +1,109 @@
+{
+  "id": "dica-sql-delete-020",
+  "niche": "programacao",
+  "title": "Dica rápida: antes de apagar, consulte com o mesmo filtro",
+  "fontes": [
+    "PostgreSQL, documentação: 'BEGIN' / 'ROLLBACK' (postgresql.org/docs/current/sql-begin.html) — a confirmar",
+    "MySQL, documentação: transações no InnoDB (dev.mysql.com/doc/refman/8.0/en/commit.html) — a confirmar"
+  ],
+  "revisar": "DICA PRÁTICA (sem caso real). CHECAR: (a) 'UPDATE/DELETE sem WHERE afeta todas as linhas' (padrão SQL); (b) BEGIN/ROLLBACK desfaz DELETE em bancos transacionais (PostgreSQL, MySQL com InnoDB); NÃO vale para comandos que fazem commit automático (ex.: DDL no MySQL), nem para tabelas sem suporte a transação; (c) código roda: testar em banco de teste. O QUE UM SÊNIOR PODERIA CONTESTAR: em muitos times o autocommit está ligado e o psql/cliente pode confirmar sozinho; vale citar 'LIMIT' e revisão por outra pessoa; transação longa trava linhas. Fala evita palavras-chave em inglês (SELECT/WHERE/DELETE) para a voz; elas aparecem só no código. Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  ETAPA 2026-12-02: TESTADO no sqlite3 3.43.2: com BEGIN + DELETE + ROLLBACK, a tabela voltou de 2 para 4 linhas (dentro da transação mostrava 2); sem BEGIN, o DELETE sem filtro apagou tudo na hora (autocommit) e não dá para desfazer; o comentário '--' no meio do script funciona. Não testei PostgreSQL/MySQL.",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Esqueceu o filtro? *A tabela inteira*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha de olhos arregalados diante de uma tabela de banco de dados em que todas as linhas estão sumindo de uma vez.",
+      "narration": "Esqueceu o filtro? Você apagou a tabela inteira.",
+      "src": "media/programacao/dica-sql-delete-020/cena-0.png",
+      "tela": "Apagar sem filtro limpa a tabela inteira"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-sql-delete-020/cena-1.png",
+      "tela": "O erro clássico",
+      "fundo": "Joaninha apontando para uma tabela com uma linha só destacada em vermelho e as outras ao fundo escurecidas.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha apontando para uma tabela com uma linha só destacada em vermelho e as outras ao fundo escurecidas. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Esquecer o filtro num comando de apagar ou atualizar muda todas as linhas."
+    },
+    {
+      "type": "code",
+      "label": "Passo 1: consulte",
+      "tone": "good",
+      "filename": "consulta.sql",
+      "code": "SELECT * FROM pedidos\nWHERE status = 'teste';",
+      "highlight": [
+        1,
+        2
+      ],
+      "narration": "Primeiro, rode uma consulta com o mesmo filtro. Veja o que vai ser afetado."
+    },
+    {
+      "type": "code",
+      "label": "Passo 2: transação",
+      "tone": "good",
+      "filename": "apagar.sql",
+      "code": "BEGIN;\nDELETE FROM pedidos\nWHERE status = 'teste';\n-- conferiu? COMMIT;  senão: ROLLBACK;",
+      "highlight": [
+        1,
+        4
+      ],
+      "narration": "Apague dentro de uma transação. Conferiu? Confirme. Deu errado? Desfaça."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-sql-delete-020/cena-4.png",
+      "tela": "Conferiu",
+      "fundo": "Joaninha com lupa conferindo uma lista de linhas marcadas, com um check verde.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Joaninha com lupa conferindo uma lista de linhas marcadas, com um check verde. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Confira se o número de linhas é o que você esperava."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-sql-delete-020/cena-5.png",
+      "tela": "Em produção",
+      "fundo": "Joaninha ao lado de um cofre com uma cópia de segurança, apontando para um calendário recente.",
+      "character": {
+        "pose": "cintura",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: cintura. Fundo: Joaninha ao lado de um cofre com uma cópia de segurança, apontando para um calendário recente. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Em produção, tenha uma cópia recente antes de qualquer alteração."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-sql-delete-020/cena-6.png",
+      "tela": "Vale a pena",
+      "fundo": "Joaninha comemorando ao lado de uma tabela inteira intacta e brilhante.",
+      "character": {
+        "pose": "comemorando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: comemorando. Fundo: Joaninha comemorando ao lado de uma tabela inteira intacta e brilhante. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "São trinta segundos que podem salvar o seu dia."
+    },
+    {
+      "type": "outro",
+      "title": "Primeiro *consulte*, depois apague",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Consulte primeiro, apague depois. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

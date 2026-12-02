@@ -1,0 +1,110 @@
+{
+  "id": "s3-queda-008b",
+  "niche": "programacao",
+  "title": "S3 2017: a tomada do prédio inteiro (versão curta)",
+  "fontes": [
+    "https://aws.amazon.com/message/41926/"
+  ],
+  "revisar": "v2 do 008 (o Guilherme achou lento): ~88 palavras (~37 s a 2,4 p/s), 8 cenas de 3 a 5 s, sem cena de código (não cabe em 3 s), analogia da tomada do prédio. Fatos (relato oficial da AWS, aws.amazon.com/message/41926): S3 us-east-1, 28/02/2017 (na fala só '2017'); comando de manutenção com entrada errada removeu mais servidores do que o previsto; reiniciar demorou mais que o esperado; muitos sites e apps pararam; o painel de status da AWS dependia do S3; mais de 4 horas até normalizar (APIs em ~3h41, tudo em ~4h17); AWS mudou: remoção mais lenta com piso mínimo (e painel em várias regiões, fora da fala). NÃO usei 'metade da internet' (exagero; a AWS diz 'muitos sites') e sim 'boa parte da internet', como no 008: Guilherme confirma. 'Tomada do prédio inteiro' é analogia do canal, não fato. 'Limite o estrago' e 'comando de manutenção é deploy' são lição editorial. Poses pedidas pelo Guilherme: surpresa, brava, chorando, apontando, aliviada; o character.pose usa esses nomes e o Engrenagem precisa mapeá-los (hoje existem apontando, bravo, surpreso, pensando, comemorando, cintura). Legenda 1-3 palavras por vez no centro e título-gancho 'X: a metáfora' dependem do Engrenagem. Campo 'tela' = texto de tela; 'fundo' = descrição do fundo. Imagens não geradas.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "S3, 2017: *a tomada do prédio inteiro*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Prédio de escritórios à noite com todas as janelas apagando de uma vez, joaninha de olhos arregalados na frente.",
+      "narration": "Um comando. Só um. E boa parte da internet saiu do ar.",
+      "src": "media/programacao/s3-queda-008b/cena-0.png",
+      "tela": "Bug da Amazon: o comando que derrubou vários sites"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-1.png",
+      "tela": "Puxou a tomada errada",
+      "fundo": "Painel de tomadas e fios num quarto técnico; uma mão puxa uma tomada enorme e, ao fundo, o prédio inteiro escurece.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Painel de tomadas e fios num quarto técnico; uma mão puxa uma tomada enorme e, ao fundo, o prédio inteiro escurece. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Imagina puxar uma tomada. Só que você puxa o prédio inteiro."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-2.png",
+      "tela": "Amazon, 2017: comando errado",
+      "fundo": "Sala de servidores com um terminal de comando aberto, cursor piscando, e a joaninha de boca aberta olhando a tela.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Sala de servidores com um terminal de comando aberto, cursor piscando, e a joaninha de boca aberta olhando a tela. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "S3, da Amazon, 2017. Um comando de manutenção, com a entrada errada."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-3.png",
+      "tela": "Servidores demais",
+      "fundo": "Fileiras de torres de servidores apagando uma a uma, luzes vermelhas piscando, joaninha suando e chorando.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Fileiras de torres de servidores apagando uma a uma, luzes vermelhas piscando, joaninha suando e chorando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Saíram do ar mais servidores do que o previsto. E reiniciar demorou."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-4.png",
+      "tela": "Sites e apps: fora do ar",
+      "fundo": "Telas de celular e notebook com ícones de erro empilhados e um painel de status apagado, joaninha com cara de brava.",
+      "character": {
+        "pose": "brava",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: brava. Fundo: Telas de celular e notebook com ícones de erro empilhados e um painel de status apagado, joaninha com cara de brava. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Sites e apps pararam. Até o painel de status dependia do S3."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-5.png",
+      "tela": "ANTES: no ar · DEPOIS: 4 h fora",
+      "fundo": "Tela dividida: à esquerda uma cidade iluminada, à direita a mesma cidade apagada com um relógio gigante; joaninha no meio.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Tela dividida: à esquerda uma cidade iluminada, à direita a mesma cidade apagada com um relógio gigante; joaninha no meio. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Foram mais de quatro horas até tudo voltar ao normal."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/s3-queda-008b/cena-6.png",
+      "tela": "Limite o estrago",
+      "fundo": "Joaninha aliviada limpando o suor, com uma trava de segurança e uma linha de piso mínimo marcada no chão da sala de servidores.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha aliviada limpando o suor, com uma trava de segurança e uma linha de piso mínimo marcada no chão da sala de servidores. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "A Amazon mudou: agora tira servidores aos poucos, com um piso mínimo. Moral da história: todo comando precisa de um freio."
+    },
+    {
+      "type": "outro",
+      "title": "Todo comando precisa de *freio*.",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ],
+  "voice": "chatterbox:fenrir"
+}

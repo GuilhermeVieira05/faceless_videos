@@ -1,0 +1,111 @@
+{
+  "id": "gitlab-banco-017",
+  "niche": "programacao",
+  "title": "GitLab 2017: o banco apagado no servidor errado",
+  "fontes": [
+    "Post-mortem do GitLab: 'Postmortem of database outage of January 31' (about.gitlab.com/blog/2017/02/10/postmortem-of-database-outage-of-january-31/) — link e trechos a confirmar",
+    "GitLab, transmissão ao vivo da recuperação no YouTube (fev/2017) — a confirmar"
+  ],
+  "revisar": "CHECAR FATOS (caso real, de memória; abrir o post-mortem antes de produzir): (a) data 31/01/2017; (b) engenheiro tentava consertar atraso da réplica do banco e apagou o diretório de dados no servidor PRINCIPAL em vez da réplica (fala: 'servidor principal, não no reserva'); (c) 'nenhum dos cinco backups funcionava direito': o post-mortem diz que, das cinco técnicas de backup/replicação, nenhuma estava funcionando de forma confiável; conferir a contagem; (d) recuperação por um snapshot de cerca de seis horas antes: conferir '6 horas' de dados perdidos; (e) GitLab publicou o relato e transmitiu a recuperação ao vivo: conferir. NÃO citei nome do engenheiro nem número de projetos/usuários afetados. O QUE UM SÊNIOR PODERIA CONTESTAR: simplifiquei a causa (o post-mortem lista várias falhas em cadeia, não só o comando); 'tarde da noite' é fuso da Europa. Tom sem culpar a pessoa. Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. OK; conferido no post-mortem/nota do GitLab (31/01/2017, servidor principal, cinco técnicas sem funcionar, snapshot manual de ~6 h, transmissão no YouTube). ETAPA 2026-12-02: gancho encurtado (primeira frase = choque concreto).",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "GitLab: *um comando*, banco apagado",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha de olhos arregalados diante de uma sala de servidores com uma tela vermelha gigante piscando, um cursor de terminal sobre um servidor.",
+      "narration": "Um comando no servidor errado apagou o banco do GitLab.",
+      "src": "media/programacao/gitlab-banco-017/cena-0.png",
+      "tela": "Bug do GitLab: um comando no servidor errado"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-1.png",
+      "tela": "GitLab, 2017: tarde da noite",
+      "fundo": "Sala de servidores escura, joaninha cansada com xícara de café olhando para um monitor com um aviso amarelo.",
+      "character": {
+        "pose": "pensando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Sala de servidores escura, joaninha cansada com xícara de café olhando para um monitor com um aviso amarelo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Tarde da noite, um engenheiro tentava consertar o banco reserva."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-2.png",
+      "tela": "Servidor errado",
+      "fundo": "Dois servidores iguais lado a lado, um com etiqueta 'principal' e outro 'reserva'; a joaninha apontando para o errado com um botão de apagar.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Dois servidores iguais lado a lado, um com etiqueta 'principal' e outro 'reserva'; a joaninha apontando para o errado com um botão de apagar. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Mandou apagar os dados. Mas no servidor principal, não no reserva."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-3.png",
+      "tela": "Cinco backups",
+      "fundo": "Cinco caixas de backup em fila, todas com um X vermelho e rachaduras; a joaninha de mãos na cabeça.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Cinco caixas de backup em fila, todas com um X vermelho e rachaduras; a joaninha de mãos na cabeça. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Sobravam os backups. Só que nenhum dos cinco funcionava direito."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-4.png",
+      "tela": "Seis horas perdidas",
+      "fundo": "Um relógio gigante voltando seis horas e páginas de papel voando e sumindo ao redor da joaninha.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Um relógio gigante voltando seis horas e páginas de papel voando e sumindo ao redor da joaninha. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Uma cópia de seis horas antes salvou parte. Seis horas de dados se perderam."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-5.png",
+      "tela": "Tudo às claras",
+      "fundo": "Joaninha de cintura diante de uma câmera de transmissão ao vivo com luz vermelha, um servidor sendo reparado ao fundo.",
+      "character": {
+        "pose": "cintura",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: cintura. Fundo: Joaninha de cintura diante de uma câmera de transmissão ao vivo com luz vermelha, um servidor sendo reparado ao fundo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "O GitLab contou tudo em público e transmitiu a recuperação ao vivo."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/gitlab-banco-017/cena-6.png",
+      "tela": "A lição",
+      "fundo": "Joaninha apontando para um cofre aberto com um cartaz de 'testado' em um backup brilhante.",
+      "character": {
+        "pose": "apontando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha apontando para um cofre aberto com um cartaz de 'testado' em um backup brilhante. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Backup que ninguém testou é só uma esperança."
+    },
+    {
+      "type": "outro",
+      "title": "Teste seu *backup*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Teste seu backup. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

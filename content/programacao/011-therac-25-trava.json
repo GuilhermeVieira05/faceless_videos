@@ -1,0 +1,106 @@
+{
+	"id": "therac-25-011",
+	"niche": "programacao",
+	"title": "Bug da radioterapia: a trava que sumiu",
+	"fontes": [
+		"Nancy Leveson e Clark Turner, 'An Investigation of the Therac-25 Accidents', IEEE Computer, vol. 26, nº 7, 1993 (web.stanford.edu/class/cs240/old/sp2014/readings/therac-25.pdf) — link a confirmar"
+	],
+	"revisar": "TEMA SENSÍVEL: sem humor; poses sérias, nada de piada. CONFIRMAR na fonte: (a) trava física removida do Therac vinte e cinco, segurança só no software; (b) falha disparada quando o operador editava os dados rápido demais (condição de corrida); (c) 'pelo menos seis acidentes graves, entre 1985 e 1987, com mortes' (Leveson e Turner; confirmar contagem de mortes antes de falar um número); (d) 'a máquina quase não avisava do erro' (mensagens de erro crípticas); (e) 'faltou teste e uma trava independente' é a conclusão da investigação, a conferir. A analogia do garçom e da cozinha é do canal. Molde do 008b (aprovado). Fala sem sigla soletrada; poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem (ver 008b). Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01, Leveson e Turner 1993 aberto): seis acidentes conhecidos jun/1985 a jan/1987 com mortes e feridos graves (sem número de mortes na fala, correto); Therac-20 tinha circuitos de proteção independentes e intertravas mecânicas, Therac-25 dependia mais do software; falha ao editar dados rápido (janela de ~8 s). O artigo diz que atribuir a uma causa única é erro, por isso o gancho não diz 'o culpado: um bug'.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Bug da radioterapia: *a trava que sumiu*",
+			"character": {
+				"pose": "surpresa",
+				"lado": "direita"
+			},
+			"fundo": "Sala de hospital com uma máquina grande de radioterapia e uma luz vermelha, joaninha preocupada.",
+			"narration": "Uma máquina de tratar câncer deu radiação demais. Por trás, um erro de programa."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-1.png",
+			"tela": "Menos travas de hardware",
+			"fundo": "Painel com uma trava de segurança mecânica sendo retirada, joaninha apontando.",
+			"character": {
+				"pose": "apontando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Painel com uma trava de segurança mecânica sendo retirada, joaninha apontando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "No Therac vinte e cinco, o fabricante deixou de manter travas de hardware das versões anteriores. A segurança dependia mais do programa."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-2.png",
+			"tela": "Digitou rápido demais",
+			"fundo": "Mãos digitando num teclado antigo de hospital, tela com números mudando.",
+			"character": {
+				"pose": "pensando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Mãos digitando num teclado antigo de hospital, tela com números mudando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-right",
+			"narration": "Se o operador corrigia os dados rápido demais, o programa se embolava."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-3.png",
+			"tela": "Dose muito maior",
+			"fundo": "Medidor de dose no vermelho, joaninha preocupada de olhos molhados.",
+			"character": {
+				"pose": "chorando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Medidor de dose no vermelho, joaninha preocupada de olhos molhados. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "A máquina entregava uma dose muito maior que a certa. Sem avisar direito."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-4.png",
+			"tela": "O garçom e a cozinha",
+			"fundo": "Garçom anotando pedido novo e cozinha preparando o prato antigo.",
+			"character": {
+				"pose": "apontando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Garçom anotando pedido novo e cozinha preparando o prato antigo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Parece garçom e cozinha: o pedido mudou, a cozinha fez o antigo."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-5.png",
+			"tela": "Pelo menos seis acidentes",
+			"fundo": "Seis velas acesas em fileira numa mesa escura, joaninha de cabeça baixa.",
+			"character": {
+				"pose": "chorando",
+				"lado": "esquerda"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Seis velas acesas em fileira numa mesa escura, joaninha de cabeça baixa. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-out",
+			"narration": "Foram pelo menos seis acidentes graves, entre 1985 e 1987. Pessoas morreram."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/therac-25-011/cena-6.png",
+			"tela": "Faltou uma segunda trava",
+			"fundo": "Duas portas lado a lado: uma trancada com cadeado, a outra aberta, joaninha séria olhando.",
+			"character": {
+				"pose": "pensando",
+				"lado": "direita"
+			},
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Duas portas lado a lado: uma trancada com cadeado, a outra aberta, joaninha séria olhando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "A investigação mostrou: faltou teste e faltou uma trava independente."
+		},
+		{
+			"type": "outro",
+			"title": "Software crítico não pode ser a *única trava*.",
+			"subtitle": "Segue @bugdeproducao",
+			"narration": "Software crítico não pode ser a única trava. Segue o Bug de Produção."
+		}
+	]
+}

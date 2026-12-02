@@ -1,0 +1,83 @@
+{
+  "id": "sao-maximiliano-kolbe-011",
+  "niche": "catolicismo",
+  "title": "Série Santos: São Maximiliano Kolbe",
+  "fontes": [
+    "Santa Sé / Vaticano: biografia de São Maximiliano Maria Kolbe (vatican.va); homilia de João Paulo II na canonização (10/10/1982) — a confirmar",
+    "Museu Auschwitz-Birkenau (auschwitz.org): documentos sobre Kolbe e o bunker de fome (julho/agosto de 1941) — a confirmar",
+    "Franciszek Gajowniczek: testemunho da troca e presença na canonização — a confirmar"
+  ],
+  "revisar": "TUDO DE MEMÓRIA: Sentinela, por favor, monte a ficha de fontes antes de qualquer uso. CONFERIR: (a) frade franciscano conventual polonês (1894-1941); (b) preso pelos nazistas e enviado a Auschwitz (maio de 1941); (c) após a fuga de um prisioneiro, dez homens foram escolhidos para morrer por inanição (julho de 1941); (d) um deles, Franciszek Gajowniczek, lamentou pela família; Kolbe se ofereceu para ir no lugar (fala: 'se ofereceu', sem citar frase); (e) morreu em agosto de 1941 (14/08, por injeção, após duas semanas; NÃO detalhado); (f) Gajowniczek sobreviveu e esteve na canonização em 1982 (conferir); (g) canonizado por João Paulo II em 10/10/1982, como mártir (conferir categoria). TEMAS SENSÍVEIS: Holocausto; sem imagens explícitas, sem símbolos nazistas (silhuetas, arame farpado, mãos). Fecho factual, sem leitura de fé; fórmula 'a Igreja o canonizou em' (a fala usa 'viu a canonização'). Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial. Pessoa histórica real em 3D chibi: Guilherme deve aprovar o tratamento visual. REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Conferido (Museu de Auschwitz): fuga em 29/07/1941, dez homens do Bloco 14, morte em 14/08/1941, canonização em 10/10/1982. 'Mártir' não usado na fala. Sem símbolos nazistas, bunker ou injeção. AVISO ao Guilherme: Kolbe publicou textos polêmicos antes da guerra; pode surgir nos comentários. Ficha: pesquisa/2026-12-02-bakhita-kolbe-fontes.md.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Série Santos",
+      "title": "Auschwitz, 1941: *ele ocupou o lugar de outro*",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-0.png",
+      "fundo": "Cerca de arame farpado sob céu cinzento ao amanhecer, com a silhueta chibi de um frade franciscano de hábito marrom de costas, e um facho de luz dourada sobre ele. Sem símbolos nazistas, sem violência. Pessoa histórica em versão chibi respeitosa.",
+      "imagem_prompt": "Cerca de arame farpado sob céu cinzento ao amanhecer, com a silhueta chibi de um frade franciscano de hábito marrom de costas, e um facho de luz dourada sobre ele. Sem símbolos nazistas, sem violência. Pessoa histórica em versão chibi respeitosa. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "narration": "Auschwitz, 1941. Um prisioneiro, condenado à fome. Outro se ofereceu no lugar dele."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-1.png",
+      "tela": "Frade polonês",
+      "fundo": "Frade franciscano chibi de hábito marrom e cordão branco sorrindo, diante de uma pequena igreja nevada na Polônia; luz dourada.",
+      "imagem_prompt": "Frade franciscano chibi de hábito marrom e cordão branco sorrindo, diante de uma pequena igreja nevada na Polônia; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-right",
+      "narration": "Maximiliano Kolbe era um frade franciscano polonês."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-2.png",
+      "tela": "Preso",
+      "fundo": "Silhueta do frade chibi atrás de portões de ferro cinzentos de um campo; arame farpado; sem soldados, só sombras.",
+      "imagem_prompt": "Silhueta do frade chibi atrás de portões de ferro cinzentos de um campo; arame farpado; sem soldados, só sombras. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-out",
+      "narration": "Os nazistas o prenderam e o enviaram ao campo de Auschwitz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-3.png",
+      "tela": "Dez escolhidos",
+      "fundo": "Fileira de dez silhuetas pequenas de prisioneiros, sob um facho de luz cinza; sem rostos; clima de silêncio.",
+      "imagem_prompt": "Fileira de dez silhuetas pequenas de prisioneiros, sob um facho de luz cinza; sem rostos; clima de silêncio. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-left",
+      "narration": "Quando um prisioneiro fugiu, dez homens foram escolhidos para morrer de fome."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-4.png",
+      "tela": "Um deu um passo",
+      "fundo": "Silhueta do frade chibi dando um passo à frente da fila, com uma luz dourada fina o acompanhando; mão estendida.",
+      "imagem_prompt": "Silhueta do frade chibi dando um passo à frente da fila, com uma luz dourada fina o acompanhando; mão estendida. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-in",
+      "narration": "Um deles lamentou pela família. Kolbe se ofereceu para ir no lugar dele."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-5.png",
+      "tela": "Até o fim",
+      "fundo": "Uma única vela acesa numa mesa simples e mãos juntas de frade chibi em oração, luz dourada; sem violência.",
+      "imagem_prompt": "Uma única vela acesa numa mesa simples e mãos juntas de frade chibi em oração, luz dourada; sem violência. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-right",
+      "narration": "Ficou com os condenados até o fim e morreu em agosto de 1941."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sao-maximiliano-kolbe-011/cena-6.png",
+      "tela": "Canonização",
+      "fundo": "Praça da Basílica de São Pedro com um retrato bordado do frade chibi sorrindo e uma luz dourada; sem rostos de multidão.",
+      "imagem_prompt": "Praça da Basílica de São Pedro com um retrato bordado do frade chibi sorrindo e uma luz dourada; sem rostos de multidão. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-out",
+      "narration": "O homem salvo sobreviveu à guerra. A Igreja canonizou Kolbe em 1982."
+    },
+    {
+      "type": "outro",
+      "title": "São Maximiliano *Kolbe*",
+      "subtitle": "Série Santos",
+      "narration": "Ele se ofereceu para morrer no lugar de outro.",
+      "tela": "São Maximiliano Kolbe"
+    }
+  ]
+}

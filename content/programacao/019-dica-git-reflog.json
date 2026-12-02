@@ -1,0 +1,108 @@
+{
+  "id": "dica-git-reflog-019",
+  "niche": "programacao",
+  "title": "Dica rápida: recupere o commit perdido com o reflog",
+  "fontes": [
+    "Git SCM, documentação oficial: 'git-reflog' (git-scm.com/docs/git-reflog) — a confirmar",
+    "Git SCM, 'git-reset' (git-scm.com/docs/git-reset), opção --hard — a confirmar",
+    "Pro Git, cap. 10.7 'Git Internals - Maintenance and Data Recovery' (git-scm.com/book) — a confirmar"
+  ],
+  "revisar": "DICA PRÁTICA (sem caso real). CHECAR: (a) 'git reflog' lista as posições anteriores de HEAD; (b) 'git reset --hard <código>' volta o ramo para aquele commit e DESCARTA alterações não commitadas (o texto fala só de commit perdido); (c) entradas expiram: padrão 90 dias para alcançáveis e 30 para inalcançáveis; fala diz 'algumas semanas' (conferir a faixa); (d) código roda: testar com repositório de teste antes de produzir. O QUE UM SÊNIOR PODERIA CONTESTAR: mais seguro é 'git branch recuperado <código>' em vez de reset --hard; coloquei o reset por ser o passo mais conhecido e avisei do risco no texto da tela. Fala sem digitar o comando: 'rifilóg' via pronuncia.json (a testar). Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  ETAPA 2026-12-02: TESTADO em repositório de teste (/private/tmp/gt, git local): após 'git reset --hard HEAD~2' o reflog mostra o commit perdido em HEAD@{1}; 'git reset --hard <hash>' trouxe os commits de volta. TESTADO também: reset --hard descartou um arquivo novo só adicionado ao índice (não commitado), por isso o aviso na fala. Código da tela ajustado ao formato real (hash curto primeiro, HEAD@{0} é o mais recente). Prazo de expiração (90/30 dias) NÃO testado; a fala diz 'algumas semanas'.",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Apagou um commit? *Ele ainda existe*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha segurando a cabeça diante de um monitor com um histórico de commits que de repente ficou vazio.",
+      "narration": "Seu commit sumiu? Ele ainda existe.",
+      "src": "media/programacao/dica-git-reflog-019/cena-0.png",
+      "tela": "Commit sumiu? Ele ainda existe"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-git-reflog-019/cena-1.png",
+      "tela": "O git guarda um diário",
+      "fundo": "Um diário gigante aberto com marcas de cada passo, joaninha lendo com uma lupa.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Um diário gigante aberto com marcas de cada passo, joaninha lendo com uma lupa. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "O git guarda um diário de todos os lugares por onde você passou."
+    },
+    {
+      "type": "code",
+      "label": "Passo 1",
+      "tone": "good",
+      "filename": "terminal",
+      "code": "git reflog\n0002ff0 HEAD@{0}: reset: moving to HEAD~2\n0012114 HEAD@{1}: commit: pagamento",
+      "highlight": [
+        3
+      ],
+      "narration": "Rode o reflog. Ache a linha do commit que sumiu e copie o código dele."
+    },
+    {
+      "type": "code",
+      "label": "Passo 2",
+      "tone": "bad",
+      "filename": "terminal",
+      "code": "git reset --hard 0012114",
+      "highlight": [
+        1
+      ],
+      "narration": "Aí volte para ele com o reset. Atenção: isso descarta o que você não commitou."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-git-reflog-019/cena-4.png",
+      "tela": "Seu trabalho voltou",
+      "fundo": "Joaninha comemorando com os braços para cima, um commit brilhante voltando para uma linha de histórico.",
+      "character": {
+        "pose": "comemorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: comemorando. Fundo: Joaninha comemorando com os braços para cima, um commit brilhante voltando para uma linha de histórico. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Pronto. O seu trabalho voltou."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-git-reflog-019/cena-5.png",
+      "tela": "Mas tem prazo",
+      "fundo": "Calendário com folhas caindo e um commit ficando transparente aos poucos, joaninha apontando para ele.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Calendário com folhas caindo e um commit ficando transparente aos poucos, joaninha apontando para ele. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Mas tem prazo. Depois de algumas semanas, o git limpa esse diário."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/dica-git-reflog-019/cena-6.png",
+      "tela": "Antes do pânico",
+      "fundo": "Joaninha respirando fundo de olhos fechados, com uma plaquinha de 'reflog' ao lado.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha respirando fundo de olhos fechados, com uma plaquinha de 'reflog' ao lado. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Antes de entrar em pânico, lembre desse comando."
+    },
+    {
+      "type": "outro",
+      "title": "Antes do pânico, o *reflog*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Antes do pânico, o reflog. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

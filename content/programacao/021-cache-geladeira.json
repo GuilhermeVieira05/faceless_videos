@@ -1,0 +1,111 @@
+{
+  "id": "cache-geladeira-021",
+  "niche": "programacao",
+  "title": "Cache explicado: a geladeira do sistema",
+  "fontes": [
+    "Wikipedia/Documentação genérica: conceito de cache (ex.: Redis, 'Caching' em redis.io/docs) — a confirmar",
+    "Phil Karlton (frase 'só há duas coisas difíceis: invalidar cache e nomear coisas') — NÃO usada na fala; a confirmar antes de citar"
+  ],
+  "revisar": "CONCEITO COM ANALOGIA (sem caso real). CHECAR: (a) definição simples: cache guarda um resultado já calculado para responder mais rápido; (b) 'quando jogar fora' = expiração/invalidação (sem sigla na fala); (c) não afirmei tempos nem ganhos numéricos. O QUE UM SÊNIOR PODERIA CONTESTAR: a analogia mercado/geladeira cobre bem o padrão 'cache-aside' (busca no cache, se falhar vai ao banco e guarda); outros padrões (write-through etc.) ficaram de fora; 'dado velho' também pode causar bug de consistência, não só 'estragar'. Pronúncia de 'cache' via pronuncia.json ('cáxe', a testar). Se houver caso real do autor com cache (há projeto cache-aside-performance), trocar o gancho por ele. Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  ETAPA 2026-12-02: REVISÃO fatos/analogia (Pena): fatos OK, sem número; analogia mercado=banco, geladeira=cache funciona para leitura (cache-aside); limite da analogia: geladeira não tem 'dado desatualizado' por mudança na origem, só por prazo; a cena 5 diz 'dado guardado também fica velho' (prazo + mudança na origem), aceitável. Não afirma ganho de velocidade em número.",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Por que o site abre rápido *na segunda vez*?",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha curiosa ao lado de uma geladeira gigante com uma lâmpada acesa, um site abrindo rápido numa tela ao fundo.",
+      "narration": "Por que um site abre mais rápido na segunda vez? Uma geladeira.",
+      "src": "media/programacao/cache-geladeira-021/cena-0.png",
+      "tela": "Por que o site abre rápido na segunda vez?"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-1.png",
+      "tela": "O mercado é o banco",
+      "fundo": "Joaninha empurrando um carrinho cheio na porta de um mercado longe, com uma estrada comprida atrás dela.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha empurrando um carrinho cheio na porta de um mercado longe, com uma estrada comprida atrás dela. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Buscar no banco de dados é como ir ao mercado toda vez que dá fome."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-2.png",
+      "tela": "A geladeira é o cache",
+      "fundo": "Joaninha abrindo a geladeira cheia de potinhos, tudo perto e à mão.",
+      "character": {
+        "pose": "comemorando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: comemorando. Fundo: Joaninha abrindo a geladeira cheia de potinhos, tudo perto e à mão. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "O cache é a geladeira. Você guarda por perto o que mais usa."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-3.png",
+      "tela": "Achou? Resposta na hora",
+      "fundo": "Joaninha pegando um potinho da geladeira, com um relâmpago de velocidade ao fundo.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha pegando um potinho da geladeira, com um relâmpago de velocidade ao fundo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Achou ali? Resposta na hora, sem sair de casa."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-4.png",
+      "tela": "Não achou? Vai ao mercado",
+      "fundo": "Joaninha voltando do mercado e guardando uma sacola na geladeira.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Joaninha voltando do mercado e guardando uma sacola na geladeira. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Não achou? Vai ao mercado e já guarda um pouco para a próxima."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-5.png",
+      "tela": "A comida estraga",
+      "fundo": "Um potinho na geladeira com mofo e uma plaquinha de data vencida, joaninha com cara de nojo.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Um potinho na geladeira com mofo e uma plaquinha de data vencida, joaninha com cara de nojo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Mas a comida estraga. Dado guardado também fica velho."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/cache-geladeira-021/cena-6.png",
+      "tela": "Quando jogar fora",
+      "fundo": "Joaninha apontando para um relógio ao lado do potinho, decidindo a hora de jogar fora.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Joaninha apontando para um relógio ao lado do potinho, decidindo a hora de jogar fora. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Por isso, você precisa decidir quando jogar fora."
+    },
+    {
+      "type": "outro",
+      "title": "Rápido, mas *nem sempre atual*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Cache é velocidade, mas nem sempre dado fresco. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

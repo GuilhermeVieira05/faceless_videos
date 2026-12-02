@@ -1,0 +1,111 @@
+{
+  "id": "ia-alucinacao-024",
+  "niche": "programacao",
+  "title": "IA inventou casos na Justiça (alucinação)",
+  "fontes": [
+    "Mata v. Avianca, Inc., Distrito Sul de Nova York (2023): ordem de sanções do juiz P. Kevin Castel (22/06/2023) — links a confirmar (courtlistener.com / Reuters, 'New York lawyers sanctioned for using fake ChatGPT cases in legal brief')",
+    "Cobertura: The New York Times (27/05/2023), Reuters (22/06/2023) — a confirmar"
+  ],
+  "revisar": "CHECAR FATOS (caso real, de memória): (a) 2023, Nova York; (b) advogado usou o ChatGPT para pesquisar jurisprudência; (c) a petição citou casos que não existiam (as matérias falam em seis); (d) ele perguntou ao ChatGPT se eram reais e a IA disse que sim; (e) o juiz Castel puniu advogados e escritório com multa de US$5.000 (conjunta); fala diz só 'multados'; (f) NÃO citei nomes. O QUE UM SÊNIOR PODERIA CONTESTAR: 'a IA prevê o texto mais provável, não verifica fatos' é simplificação (modelos podem usar busca/ferramentas); 'alucinação' é termo popular, não técnico único; o advogado alegou não saber que a IA poderia inventar. Pronúncia: 'ChatGPT' via pronuncia.json (a testar). Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Número 'seis' não confirmado na ordem de 22/06/2023 (a Avianca listou sete decisões não achadas): removido. Multa de US$5.000 conjunta (Schwartz, LoDuca e o escritório). Cenas 2 e 3 conferem.",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Casos *inventados pela IA*, citados na Justiça",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha de óculos olhando para uma pilha de processos judiciais com carimbos de 'falso' brilhando, e um martelo de juiz ao fundo.",
+      "narration": "Um advogado citou casos que nunca existiram. A IA inventou.",
+      "src": "media/programacao/ia-alucinacao-024/cena-0.png",
+      "tela": "Seis casos na Justiça. Todos inventados"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-1.png",
+      "tela": "Nova York, 2023",
+      "fundo": "Joaninha ao lado de um advogado em silhueta digitando num notebook em um escritório com livros de direito.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha ao lado de um advogado em silhueta digitando num notebook em um escritório com livros de direito. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Em 2023, um advogado americano usou o ChatGPT para pesquisar processos."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-2.png",
+      "tela": "Casos falsos",
+      "fundo": "Papéis de processos com nomes, datas e aspas, todos com uma leve rachadura e um brilho falso, joaninha desconfiada.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Papéis de processos com nomes, datas e aspas, todos com uma leve rachadura e um brilho falso, joaninha desconfiada. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "A IA entregou casos com nome, data e até citações. Tudo inventado."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-3.png",
+      "tela": "Perguntou à própria IA",
+      "fundo": "Notebook com uma janela de chat com um sinal de 'sim' verde, joaninha de braços cruzados.",
+      "character": {
+        "pose": "cintura",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: cintura. Fundo: Notebook com uma janela de chat com um sinal de 'sim' verde, joaninha de braços cruzados. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Ele perguntou à IA se eram reais. Ela respondeu que sim."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-4.png",
+      "tela": "O juiz",
+      "fundo": "Martelo de juiz batendo sobre uma pilha de papéis, joaninha de capacete de estagiária olhando.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Martelo de juiz batendo sobre uma pilha de papéis, joaninha de capacete de estagiária olhando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "O juiz não achou os casos. Os dois advogados e o escritório foram multados."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-5.png",
+      "tela": "Alucinação",
+      "fundo": "Um robô de IA falando bolhas de texto bonitas e cheias de caracteres, joaninha apontando que são só bolhas.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Um robô de IA falando bolhas de texto bonitas e cheias de caracteres, joaninha apontando que são só bolhas. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "A IA prevê o texto mais provável. Não confere fatos. Isso é alucinação."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ia-alucinacao-024/cena-6.png",
+      "tela": "A lição",
+      "fundo": "Joaninha com lupa conferindo uma fonte com um selo verde ao lado de um rascunho feito por IA.",
+      "character": {
+        "pose": "comemorando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: comemorando. Fundo: Joaninha com lupa conferindo uma fonte com um selo verde ao lado de um rascunho feito por IA. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Use a IA para rascunhar, mas confira cada fonte."
+    },
+    {
+      "type": "outro",
+      "title": "Texto bonito *não é texto verdadeiro*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Texto convincente não é texto verdadeiro. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

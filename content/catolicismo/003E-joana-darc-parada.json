@@ -1,0 +1,102 @@
+{
+	"id": "joana-darc-003-E",
+	"niche": "catolicismo",
+	"title": "Santa Joana d'Arc 2 [imagem parada 3D, abertura C]",
+	"revisar": "REESCRITA NARRATIVA (2026-11-29, feedback do Guilherme). Abre em Rouen diante dos juízes 'sem defesa' e fecha de volta nisso (anulação por falta de defesa); datas: 1431, 1456, 1920. Fonte por afirmação (ficha; PC, PN, BX=sentença de 7/07/1456): Rouen 1431, cerca de 19 anos (PC; item 11 da ficha); 'sem defesa' = motivo da anulação (BX); capturada perto de Compiègne em 23/05/1430 por homens do duque da Borgonha e vendida aos ingleses (crônicas, PC; quem prendeu, debatido, não nomeado; valor não usado); salto da torre de Beaurevoir contado por ela (PC); julgamento em Rouen sob domínio inglês, bispo Pierre Cauchon (PC; formulação equilibrada: tribunal eclesiástico em território ocupado, ficha item 4); interrogatórios, acusação de heresia incluindo vozes, roupa de homem e submissão à Igreja (PC; não 'bruxaria'); abjuração em Saint-Ouen, 24/05/1431, texto debatido (PC/PN); volta à roupa de homem e relapsa, motivo debatido (PC/PN); queimada em Rouen em 30/05/1431, cerca de 19 anos, 'Jesus' como relato de testemunhas (PN); anulação 7/07/1456 por falhas graves e falta de defesa (BX); canonização 16/05/1920 (bula Bento XV) e 'anular não é canonizar'; '25 anos' = 1431 a 1456; 'quase cinco séculos' = 1431 a 1920 (489 anos); 'a história às vezes demora' é comentário editorial do canal; 'dominada pelos ingleses' = Rouen sob ocupação inglesa (PC). Sem leitura de fé nem oração. Delaroche só na cena 3, legendado como cena imaginada (1824). 'Dárc' na fala é grafia para o TTS. Cenas com imagem_pendente continuam a resolver. Ordem das imagens inalterada. Ajustes da Sentinela (precisão): julgamento = tribunal eclesiástico presidido pelo bispo Cauchon, em Rouen sob domínio inglês (PC; ficha item 4); cronologia: captura (23/05/1430), salto de Beaurevoir ANTES da venda aos ingleses (nov/1430), contado por ela (PC); 'condenação anulada' (BX 1456) no lugar de 'inocentada'; 'a submissão à Igreja' (PC).",
+	"scenes": [
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep2-parada/00.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Joana d'Arc foi condenada por um tribunal da Igreja. 25 anos depois, a condenação foi anulada. O que aconteceu?"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/01-captura.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Meses antes, foi capturada perto de Compiègne, por homens do duque da Borgonha."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/02-prisao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "pan-left",
+			"narration": "Presa, tentou fugir, saltando de uma torre. Ela mesma contou isso no processo."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/03-processo.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Vendida aos ingleses, foi julgada em Rouen por um tribunal da Igreja, presidido pelo bispo Cauchon."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/04-interrogatorio.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "pan-right",
+			"narration": "Meses de interrogatório. Acusação: heresia. Pesavam as vozes, a roupa de homem, a submissão à Igreja."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/05-abjuracao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Até que, em Saint-Ouen, houve uma abjuração. Historiadores debatem o texto que ela assinou."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/06-relapsa.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-out",
+			"narration": "Dias depois, voltou a vestir roupa de homem. Foi declarada relapsa. O motivo ainda se debate."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/07-fogueira.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Era o fim. Em Rouen, foi queimada, com cerca de 19 anos. Testemunhas ouviram: Jesus."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/08-anulacao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "pan-left",
+			"narration": "Mas não acabou ali. Em 1456, a Igreja anulou o processo: falhas graves, falta de defesa."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/09-canonizacao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-out",
+			"narration": "Anular não é canonizar. Isso só veio em 1920, quando a Igreja a canonizou."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d-ep2/10-licao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (estilo 3D chibi)",
+			"motion": "zoom-in",
+			"narration": "Sem defesa em Rouen, condenação anulada 25 anos depois. A história às vezes demora."
+		},
+		{
+			"type": "outro",
+			"title": "Joana d'Arc: *1431 a 1920*",
+			"subtitle": "Série Santos",
+			"narration": "Santa Joana Dárc. Da fogueira à canonização, quase cinco séculos."
+		}
+	]
+}

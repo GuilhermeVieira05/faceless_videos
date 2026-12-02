@@ -1,0 +1,13 @@
+{
+	"id": "prog-teste-personagem-007",
+	"niche": "programacao",
+	"title": "Teste: cena media com personagem",
+	"scenes": [
+		{"type": "media", "label": "Bug de Produção", "motion": "zoom-in", "character": {"pose": "apontando", "lado": "direita"}, "narration": "Sem imagem de fundo, cai no gradiente."},
+		{"type": "media", "src": "media/catolicismo/exemplo.svg", "motion": "pan-left", "character": {"pose": "surpreso", "lado": "esquerda"}, "narration": "Agora com imagem de fundo."},
+		{"type": "media", "src": "media/nao-existe.jpg", "character": {"pose": "pensando", "lado": "direita"}, "narration": "Arquivo faltando também cai no gradiente."},
+		{"type": "media", "character": {"pose": "bravo", "lado": "esquerda"}, "narration": "Bravo."},
+		{"type": "media", "character": {"pose": "comemorando", "lado": "direita"}, "narration": "Comemorando."},
+		{"type": "media", "character": {"pose": "cintura", "lado": "esquerda"}, "narration": "Mão na cintura."}
+	]
+}

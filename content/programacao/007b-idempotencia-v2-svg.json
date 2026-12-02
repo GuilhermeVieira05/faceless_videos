@@ -1,0 +1,68 @@
+{
+	"id": "idempotencia-filas-007b",
+	"niche": "programacao",
+	"title": "Idempotência em filas (v2 do 004)",
+	"revisar": "1) Troque a história por um caso real seu (cobrança duplicada, e-mail em dobro, webhook repetido), se tiver; sem caso do Guilherme, a abertura é genérica. 2) Confirmar que 'fila entrega pelo menos uma vez' vale para a fila que você usa (SQS standard, RabbitMQ com ack, Kafka com retry: sim; SQS FIFO tem deduplicação por 5 min, não elimina o problema). 3) O código tem janela entre charge e markSeen (se cair no meio, cobra de novo); o ideal é chave de idempotência no gateway ou constraint única, e o vídeo só mostra o princípio. 4) Imagens: gerar cena-1..cena-6 em public/media/programacao/idempotencia-007/ conforme imagem_prompt. 5) Formato character {pose, lado} e cena media no nicho programacao ainda a confirmar com o Engrenagem (meta.ts só registra media em catolicismo).",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Seu cliente foi *cobrado duas vezes*. E o culpado foi a fila.",
+			"narration": "Seu cliente foi cobrado duas vezes. E o culpado foi a fila."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/idempotencia-007-svg/cena-1.svg",
+			"imagem_prompt": "Ilustração de uma fila de mensagens como esteira de caixinhas; uma caixinha marcada 'job' está parada e travada, com cara de cansada, e uma segunda cópia idêntica sai da fila ao lado. Estilo cartoon limpo, fundo escuro, cores do canal.",
+			"character": {"pose": "surpreso", "lado": "direita"},
+			"motion": "zoom-in",
+			"narration": "O job travou. A fila achou que ele morreu e mandou de novo. Ele não tinha morrido."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/idempotencia-007-svg/cena-2.svg",
+			"imagem_prompt": "Dois recibos de cobrança idênticos saindo de uma maquininha de cartão, mesmo valor, mesmo pedido, com um cliente irritado ao fundo segurando a fatura. Estilo cartoon limpo, fundo escuro.",
+			"character": {"pose": "bravo", "lado": "esquerda"},
+			"motion": "zoom-in",
+			"narration": "Mesmo pedido, duas vezes. O cliente não quer saber de fila. Quer o dinheiro dele."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/idempotencia-007-svg/cena-3.svg",
+			"imagem_prompt": "Uma fila de mensagens entregando uma caixa carimbada 'pelo menos 1 vez' a um desenvolvedor; ao lado, um aviso em letras grandes 'combinado é combinado'. Estilo cartoon limpo, fundo escuro.",
+			"character": {"pose": "pensando", "lado": "direita"},
+			"motion": "pan-left",
+			"narration": "Calma, a fila não errou. O combinado é entregar pelo menos uma vez. Pode vir duas."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/idempotencia-007-svg/cena-4.svg",
+			"imagem_prompt": "Seta grande apontando para um consumidor (bloco de código simples com um escudo) recebendo duas mensagens iguais e tratando só uma. A palavra 'idempotência' em destaque. Estilo cartoon limpo, fundo escuro.",
+			"character": {"pose": "apontando", "lado": "esquerda"},
+			"motion": "zoom-in",
+			"narration": "Quem aguenta mensagem repetida é o seu código. Isso é idempotência."
+		},
+		{
+			"type": "code",
+			"label": "A lição",
+			"tone": "good",
+			"filename": "consumer.ts",
+			"code": "async function handle(msg) {\n  if (await seen(msg.id)) return;\n  await charge(msg.orderId);\n  await markSeen(msg.id);\n}",
+			"highlight": [2],
+			"narration": "Antes de cobrar, confere o id da mensagem. Já viu? Ignora."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/idempotencia-007-svg/cena-5.svg",
+			"imagem_prompt": "A mesma mensagem chegando duas vezes a um consumidor, e um único recibo saindo, com um selo verde 'cobrado 1x'. Confete discreto. Estilo cartoon limpo, fundo escuro.",
+			"character": {"pose": "comemorando", "lado": "direita"},
+			"motion": "zoom-out",
+			"narration": "Receber duas vezes dá o mesmo resultado de receber uma. Cobrado uma vez, você dorme em paz."
+		},
+		{
+			"type": "outro",
+			"title": "A fila pode entregar *duas vezes*. Seu código tem que aguentar.",
+			"narration": "A fila pode entregar duas vezes. Seu código tem que aguentar."
+		}
+	]
+}

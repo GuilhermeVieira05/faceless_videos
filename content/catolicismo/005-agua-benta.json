@@ -1,0 +1,84 @@
+{
+  "id": "agua-benta-005",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 2: a água benta",
+  "fontes": [
+    "Catecismo da Igreja Católica §1667-1670 (sacramentais; §1668 cita a aspersão com água benta, que recorda o Batismo): https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_1.html ; §2111 (superstição): https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/iii_you_shall_have_no_other_gods_before_me.html (conferidos pela Sentinela, em inglês)",
+    "Instrução Geral do Missal Romano (IGMR) nº 51: bênção e aspersão da água, aos domingos, sobretudo no Tempo Pascal, em lugar do ato penitencial, como lembrança do Batismo (texto via USCCB; link do vatican.va a confirmar); textos no Apêndice II do Missal",
+    "Ritual de Bênçãos (De Benedictionibus), bênção da água — a confirmar",
+    "Origem antiga do costume: fonte a confirmar (não citar data nem papa sem fonte; a atribuição a um papa do século II é tradição, não usada)"
+  ],
+  "revisar": "CONFIRMAR NAS FONTES (não abri os links): (a) CIC §1667: sacramentais são sinais sagrados pelos quais se obtêm efeitos sobretudo espirituais pela intercessão da Igreja; §1668: preparam para receber o fruto dos sacramentos e santificam circunstâncias da vida (fala: 'sinais sagrados que nos preparam para viver a fé', paráfrase); (b) água benta é abençoada pelo sacerdote e é sacramental; (c) 'ao tocar a água lembramos do Batismo' (tradição litúrgica; conferir texto do Missal/Ritual ou documento oficial); (d) rito de aspersão na Missa: 'às vezes' (opcional, sobretudo domingos); (e) 'costume muito antigo' sem data: confirmar origem; (f) uso em casa 'para rezar' (Ritual de Bênçãos, conferir); (g) 'não é mágica nem amuleto; conta a fé e a oração da Igreja': CIC §1667 (intercessão da Igreja) e §2111 (superstição como atribuir importância mágica a práticas legítimas). Regra de doutrina: nenhuma figura divina (só luz, mãos, pia, cruz, igreja). Lia e Vovó Rosa conforme as fichas aprovadas. Sem sigla, sem números. Imagens não geradas. REVISÃO DA SENTINELA (2026-12-01): aprovado, ajustes aplicados: 'muita gente' (não generalizar), 'preparam para receber a graça de Deus' (CIC §1670), 'aos domingos' (IGMR 51), 'conta a oração da Igreja e a fé de quem a usa' (CIC §2111, disposições interiores), fecho 'lembra o Batismo' (sem presumir que quem assiste é batizado). Conferido: 'lembra o Batismo' = CIC §1668; 'sinais sagrados' = §1667. Ainda a confirmar: Ritual de Bênçãos, Missal em português, IGMR 51 no vatican.va, origem do costume (sem data nem papa).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "Por que tem água na *entrada da igreja*?",
+      "src": "media/catolicismo/agua-benta-005/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) na entrada de uma igreja aconchegante, ao lado de uma pia de água benta de pedra, luz dourada pela porta; Lia olhando curiosa para a pia.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) na entrada de uma igreja aconchegante, ao lado de uma pia de água benta de pedra, luz dourada pela porta. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Na entrada da igreja, muita gente molha a mão. Mas sabe por quê?"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-1.png",
+      "tela": "É água benta",
+      "fundo": "Vovó Rosa explicando com carinho à Lia, ao lado da pia de pedra com água brilhando; luz dourada suave.",
+      "imagem_prompt": "Vovó Rosa explicando com carinho à Lia, ao lado da pia de pedra com água brilhando; luz dourada suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "É água benta. Abençoada pelo sacerdote, a Igreja a chama de sacramental."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-2.png",
+      "tela": "O que é um sacramental",
+      "fundo": "Mãos de um sacerdote abençoando uma jarra de água sobre o altar, em close; luz dourada no fundo, sem rosto à mostra.",
+      "imagem_prompt": "Mãos de um sacerdote abençoando uma jarra de água sobre o altar, em close; luz dourada no fundo, sem rosto à mostra. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "Sacramentais são sinais sagrados que nos preparam para receber a graça de Deus."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-3.png",
+      "tela": "Lembra o Batismo",
+      "fundo": "Mão da Lia tocando a água da pia, gotas brilhando, e em seguida traçando o sinal da cruz; Vovó Rosa sorrindo ao lado.",
+      "imagem_prompt": "Mão da Lia tocando a água da pia, gotas brilhando, e em seguida traçando o sinal da cruz; Vovó Rosa sorrindo ao lado. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Ao tocar a água, lembramos do nosso Batismo. Depois, fazemos o sinal da cruz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-4.png",
+      "tela": "Água benta na Missa",
+      "fundo": "Interior de igreja, aspersório sendo balançado sobre os bancos, gotas de água brilhando no ar; Lia e Vovó Rosa nos bancos, de olhos fechados; sem rosto do sacerdote.",
+      "imagem_prompt": "Interior de igreja, aspersório sendo balançado sobre os bancos, gotas de água brilhando no ar; Lia e Vovó Rosa nos bancos, de olhos fechados; sem rosto do sacerdote. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Na Missa, aos domingos, às vezes o sacerdote asperge o povo com água benta."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-5.png",
+      "tela": "Um costume antigo",
+      "fundo": "Garrafinha de água benta ao lado de um crucifixo simples e uma vela numa prateleira de madeira de uma casa aconchegante; Vovó Rosa ao fundo rezando com Lia.",
+      "imagem_prompt": "Garrafinha de água benta ao lado de um crucifixo simples e uma vela numa prateleira de madeira de uma casa aconchegante; Vovó Rosa ao fundo rezando com Lia. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "É um costume muito antigo. Muitas famílias guardam um pouco em casa, para rezar."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/agua-benta-005/cena-6.png",
+      "tela": "Não é mágica",
+      "fundo": "Lia de cabeça inclinada, curiosa, com um ponto de interrogação de luz sobre a cabeça; Vovó Rosa apontando para o coração com um sorriso; ao fundo, a pia e uma cruz iluminadas.",
+      "imagem_prompt": "Lia de cabeça inclinada, curiosa, com um ponto de interrogação de luz sobre a cabeça; Vovó Rosa apontando para o coração com um sorriso; ao fundo, a pia e uma cruz iluminadas. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, pia, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "Não é mágica nem amuleto. Conta a oração da Igreja e a fé de quem a usa."
+    },
+    {
+      "type": "outro",
+      "title": "A água que *lembra o Batismo*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "A água benta lembra o Batismo.",
+      "tela": "A água que lembra o Batismo"
+    }
+  ]
+}

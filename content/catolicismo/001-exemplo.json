@@ -1,0 +1,20 @@
+{
+	"id": "cat-exemplo-001",
+	"niche": "catolicismo",
+	"title": "Exemplo de cena de mídia",
+	"scenes": [
+		{
+			"type": "hook",
+			"title": "Você sabia *disto*?",
+			"narration": "Você sabia disto sobre a fé católica?"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/exemplo.svg",
+			"motion": "zoom-in",
+			"label": "Exemplo",
+			"narration": "Aqui entra uma imagem ou clipe com movimento, legenda e narração."
+		},
+		{"type": "outro"}
+	]
+}

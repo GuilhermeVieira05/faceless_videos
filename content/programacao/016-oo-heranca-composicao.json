@@ -1,0 +1,109 @@
+{
+  "id": "oo-heranca-composicao-016",
+  "niche": "programacao",
+  "title": "Herança x composição: o erro favorito",
+  "fontes": [
+    "Gamma, Helm, Johnson e Vlissides, 'Design Patterns: Elements of Reusable Object-Oriented Software' (1994), cap. 1 — consulta em livro; trecho a confirmar (princípio 'prefira composição de objetos à herança de classe', cap. 1)",
+    "Joshua Bloch, 'Effective Java', item 'Favor composition over inheritance' (item 16 na 2ª ed.; item 18 na 3ª ed.) — número do item a confirmar"
+  ],
+  "revisar": "O QUE UM SÊNIOR PODERIA CONTESTAR: (a) o gancho 'erro favorito de quem aprendeu OO' é opinativo; a fala diz 'herança demais', e o roteiro afirma explicitamente que herança não é errada; (b) 'mexeu na classe de cima, quebrou todo mundo' descreve o problema da classe base frágil (Bloch); não é regra absoluta; (c) 'prefira composição' é o conselho do GoF e do Bloch: 'prefira', não 'sempre'; Bloch também diz que herança é adequada quando há relação 'é um' real e a classe foi projetada para herdar (a fala resume em 'um é, de verdade, um tipo do outro'); (d) composição x herança em linguagens com mixins/traits e em Go muda o desenho; (e) LEGO é analogia do canal. Conferir os números do item no Effective Java antes de citar edição. Mini-série 'Orientação a Objetos com a joaninha' (014-016). Molde do 008b/012. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01): numeração do Effective Java: 1ª ed. item 14, 2ª ed. item 16, 3ª ed. item 18 (a fonte já diz 16 e 18; o 14 é da 1ª ed.). GoF cap. 1 traz 'favor object composition over class inheritance' (p. 20 segundo citações; não li o livro). 'Quebrou todo mundo' virou 'pode quebrar' (classe base frágil não é regra absoluta).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Herança x composição: *o erro favorito*",
+      "character": {
+        "pose": "brava",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha de braços cruzados diante de uma árvore genealógica gigante e torta de blocos de código, com cara de brava.",
+      "narration": "Herança demais quebra seu código. Você já caiu nessa?",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-0.png"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-1.png",
+      "tela": "Herança parece ótima",
+      "fundo": "Joaninha apontando para uma setinha que copia uma caixa de código para outra, com ar de espertinha.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha apontando para uma setinha que copia uma caixa de código para outra, com ar de espertinha. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Herança parece ótima: reaproveita código com uma linha. Aí a coisa cresce."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-2.png",
+      "tela": "Mexeu em cima, quebrou embaixo",
+      "fundo": "Uma torre alta de blocos com a base sendo mexida e os blocos de cima desabando, joaninha chorando.",
+      "character": {
+        "pose": "chorando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Uma torre alta de blocos com a base sendo mexida e os blocos de cima desabando, joaninha chorando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Mexeu na classe de cima? Pode quebrar todo mundo lá embaixo."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-3.png",
+      "tela": "Composição: peças de Lego",
+      "fundo": "Joaninha montando um robô com peças coloridas de encaixe, de olhos brilhando.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Joaninha montando um robô com peças coloridas de encaixe, de olhos brilhando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Composição é Lego: você monta o objeto encaixando peças pequenas."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-4.png",
+      "tela": "Troca a peça, sem mexer no resto",
+      "fundo": "Joaninha trocando um braço do robô de encaixe por outro, o resto do robô intacto.",
+      "character": {
+        "pose": "aliviada",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: aliviada. Fundo: Joaninha trocando um braço do robô de encaixe por outro, o resto do robô intacto. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Precisa de outro comportamento? Troca a peça, sem mexer no resto."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-5.png",
+      "tela": "Herança não é proibida",
+      "fundo": "Uma árvore genealógica pequena e bem cuidada, com poucos galhos, joaninha pensativa ao lado.",
+      "character": {
+        "pose": "pensando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Uma árvore genealógica pequena e bem cuidada, com poucos galhos, joaninha pensativa ao lado. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Herança não é errada. Serve quando um objeto é, de verdade, um tipo do outro."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/oo-heranca-composicao-016/cena-6.png",
+      "tela": "Na dúvida, composição",
+      "fundo": "Joaninha apontando para duas peças de Lego encaixadas, com dois livros clássicos empilhados ao lado.",
+      "character": {
+        "pose": "apontando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Joaninha apontando para duas peças de Lego encaixadas, com dois livros clássicos empilhados ao lado. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Na dúvida, prefira composição. É o conselho de dois livros clássicos."
+    },
+    {
+      "type": "outro",
+      "title": "Prefira composição quando der.",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Prefira composição quando der. Segue o Bug de Produção."
+    }
+  ],
+  "voice": "chatterbox:fenrir"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "santa-bakhita-010",
+  "niche": "catolicismo",
+  "title": "Série Santos: Santa Josefina Bakhita",
+  "fontes": [
+    "Santa Sé / Vaticano: biografia oficial de Santa Josefina Bakhita (vatican.va, canonização em 1º/10/2000) — a confirmar",
+    "Homilia de João Paulo II na canonização (1º/10/2000) — a confirmar",
+    "Bento XVI, encíclica Spe Salvi (2007), nº 3, que conta a vida de Bakhita — a confirmar",
+    "Irmãs Canossianas: site oficial, biografia — a confirmar"
+  ],
+  "revisar": "TUDO DE MEMÓRIA: Sentinela, por favor, monte a ficha de fontes antes de qualquer uso. CONFERIR: (a) nascida no Sudão (Darfur), sequestrada ainda criança por traficantes de escravos (fala sem idade); (b) 'Bakhita' ('afortunada') foi o nome dado pelos sequestradores, depois de ela esquecer o próprio; (c) vendida várias vezes e maltratada (sem detalhes); (d) levada à Itália (pelo cônsul italiano), entregue a uma família e acolhida pelas Irmãs Canossianas em Veneza; (e) a Justiça italiana reconheceu que era livre (processo ~1889); (f) batizada em 1890 como Josefina, virou religiosa canossiana e viveu décadas em Schio; (g) canonizada por João Paulo II em 1º/10/2000 (fala: 'em dois mil'); (h) padroeira das vítimas do tráfico de pessoas (conferir título oficial; também é padroeira do Sudão). TEMAS SENSÍVEIS: escravidão e violência, sem imagens explícitas (sombras e símbolos). Fecho sem leitura de fé, padrão da Joana. Fórmula 'a Igreja a canonizou em'. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial. Pessoa histórica real em 3D chibi: Guilherme deve aprovar o tratamento visual. REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Fatos conferem na biografia oficial (vatican.va); 'padroeira das vítimas do tráfico' tirado (sem ato oficial achado); cena 5 usa a formulação segura; sem correntes nem açoites; Guilherme aprova o 3D chibi. Ficha: pesquisa/2026-12-02-bakhita-kolbe-fontes.md.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Série Santos",
+      "title": "Ela esqueceu *o próprio nome*",
+      "src": "media/catolicismo/santa-bakhita-010/cena-0.png",
+      "fundo": "Menina chibi africana de vestido simples, sozinha numa savana ao entardecer, olhando para o céu alaranjado; silhuetas de uma caravana ao longe; luz dourada. Tom sensível, sem violência. Pessoa histórica em versão chibi respeitosa.",
+      "imagem_prompt": "Menina chibi africana de vestido simples, sozinha numa savana ao entardecer, olhando para o céu alaranjado; silhuetas de uma caravana ao longe; luz dourada. Tom sensível, sem violência. Pessoa histórica em versão chibi respeitosa. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "narration": "Sequestrada ainda criança, ela esqueceu até o próprio nome."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-1.png",
+      "tela": "Sudão",
+      "fundo": "Aldeia de casinhas de barro numa savana ao entardecer, uma menina chibi de costas olhando as casas; sombras de uma caravana se aproximando.",
+      "imagem_prompt": "Aldeia de casinhas de barro numa savana ao entardecer, uma menina chibi de costas olhando as casas; sombras de uma caravana se aproximando. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-right",
+      "narration": "Nascida no Sudão, foi levada à força por traficantes de escravos."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-2.png",
+      "tela": "Bakhita",
+      "fundo": "Menina chibi de cabeça baixa sob uma luz dourada, um grande ponto de interrogação brilhando sobre ela.",
+      "imagem_prompt": "Menina chibi de cabeça baixa sob uma luz dourada, um grande ponto de interrogação brilhando sobre ela. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-out",
+      "narration": "Eles lhe deram o nome Bakhita, que significa afortunada."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-3.png",
+      "tela": "Vendida várias vezes",
+      "fundo": "Uma estrada comprida de terra com sombras de pessoas caminhando, a menina chibi pequenininha no meio; cores quentes.",
+      "imagem_prompt": "Uma estrada comprida de terra com sombras de pessoas caminhando, a menina chibi pequenininha no meio; cores quentes. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-left",
+      "narration": "Foi vendida várias vezes e sofreu muito, até chegar à Itália."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-4.png",
+      "tela": "Irmãs canossianas",
+      "fundo": "Convento simples em Veneza com freiras chibi de hábito acolhendo a jovem Bakhita na porta; luz dourada.",
+      "imagem_prompt": "Convento simples em Veneza com freiras chibi de hábito acolhendo a jovem Bakhita na porta; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-in",
+      "narration": "Lá, conheceu as irmãs canossianas e a fé católica."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-5.png",
+      "tela": "Livre",
+      "fundo": "Papel com selo de lei sobre uma mesa, uma balança de justiça ao fundo; mãos de Bakhita pegando o papel. Sem correntes.",
+      "imagem_prompt": "Papel com selo de lei sobre uma mesa, uma balança de justiça ao fundo; mãos de Bakhita pegando o papel. Sem correntes. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-right",
+      "narration": "Na Itália, a lei lhe garantiu a liberdade."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-6.png",
+      "tela": "Batizada e religiosa",
+      "fundo": "Bakhita chibi adulta com hábito de freira canossiana sorrindo diante de uma pia batismal de pedra, luz dourada.",
+      "imagem_prompt": "Bakhita chibi adulta com hábito de freira canossiana sorrindo diante de uma pia batismal de pedra, luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "zoom-out",
+      "narration": "Foi batizada, virou religiosa e viveu décadas em Schio, na Itália."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/santa-bakhita-010/cena-7.png",
+      "tela": "Canonização",
+      "fundo": "Praça da Basílica de São Pedro em Roma com um grande retrato bordado de Bakhita pendurado, flores e luz dourada; sem rostos de multidão.",
+      "imagem_prompt": "Praça da Basílica de São Pedro em Roma com um grande retrato bordado de Bakhita pendurado, flores e luz dourada; sem rostos de multidão. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Tom respeitoso, sem violência explícita (use sombras, silhuetas e símbolos). Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz e objetos.",
+      "motion": "pan-left",
+      "narration": "A Igreja a canonizou em dois mil."
+    },
+    {
+      "type": "outro",
+      "title": "Santa Josefina *Bakhita*",
+      "subtitle": "Série Santos",
+      "narration": "Santa Josefina Bakhita. Seu dia, 8 de fevereiro, é o Dia de Oração contra o Tráfico de Pessoas.",
+      "tela": "Santa Josefina Bakhita"
+    }
+  ]
+}

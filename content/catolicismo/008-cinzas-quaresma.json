@@ -1,0 +1,84 @@
+{
+  "id": "cinzas-008",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 5: as cinzas e a Quaresma",
+  "fontes": [
+    "Catecismo da Igreja Católica §540 (Quaresma e os quarenta dias de Jesus no deserto) e §1438 (tempos e dias de penitência: Quaresma, Quarta-feira de Cinzas) — links a confirmar em vatican.va",
+    "Missal Romano, Quarta-feira de Cinzas: fórmulas 'Convertei-vos e crede no Evangelho' ou 'Lembra-te de que és pó e ao pó voltarás' (texto do Missal em português) — a confirmar",
+    "Origem das cinzas: ramos do Domingo de Ramos do ano anterior (rubrica do Missal) — a confirmar",
+    "Gênesis 3,19 ('és pó e ao pó voltarás') e Marcos 1,15 — a confirmar"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) 'Quaresma = quarenta dias de preparação para a Páscoa' (CIC §540, §1438; conferir se a contagem litúrgica exige nuance: domingos não contam, termina na Quinta-feira Santa); (b) as duas fórmulas da imposição das cinzas, no texto do Missal em português; (c) cinzas vêm de ramos abençoados no ano anterior (rubrica do Missal); (d) 'sinal de penitência' (CIC §1430-1438); (e) a imposição das cinzas é sacramental, não sacramento; não afirmei obrigação de comparecer; (f) a data da Páscoa muda: não citei data. Visual: cruz de cinza na testa de Vovó Rosa; mãos do sacerdote sem rosto; sem figuras divinas. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. OK; CIC 540 e 1438 conferem; fórmulas e ramos do ano anterior por fontes secundárias (fala corta a fórmula em 'és pó', aceitável).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "A marca de *cinza na testa*",
+      "src": "media/catolicismo/cinzas-008/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, Vovó Rosa com uma pequena cruz de cinza na testa, sorrindo serena; Lia com a cabeça inclinada, curiosa, apontando para a testa dela.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, Vovó Rosa com uma pequena cruz de cinza na testa, sorrindo serena; Lia com a cabeça inclinada, curiosa, apontando para a testa dela. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Por que alguns católicos andam com uma cruz de cinza na testa?"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-1.png",
+      "tela": "Quarta-feira de Cinzas",
+      "fundo": "Altar sóbrio com tecido roxo, tigela de cinzas sobre o altar, luz dourada suave pela janela.",
+      "imagem_prompt": "Altar sóbrio com tecido roxo, tigela de cinzas sobre o altar, luz dourada suave pela janela. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "É a Quarta-feira de Cinzas, o começo da Quaresma."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-2.png",
+      "tela": "Quaresma",
+      "fundo": "Calendário com folhas se destacando e uma estrada simples em direção à luz de uma igreja ao longe, tons roxos e dourados.",
+      "imagem_prompt": "Calendário com folhas se destacando e uma estrada simples em direção à luz de uma igreja ao longe, tons roxos e dourados. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "A Quaresma são quarenta dias de preparação para a Páscoa."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-3.png",
+      "tela": "O gesto",
+      "fundo": "Mão de um sacerdote em close, sem rosto, traçando uma cruz de cinza na testa de Vovó Rosa de olhos fechados; luz dourada.",
+      "imagem_prompt": "Mão de um sacerdote em close, sem rosto, traçando uma cruz de cinza na testa de Vovó Rosa de olhos fechados; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "O sacerdote faz uma cruz de cinza na testa, ou joga cinza sobre a cabeça."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-4.png",
+      "tela": "As palavras",
+      "fundo": "Livro aberto do Missal com um marcador roxo sobre o altar e cinzas ao lado; sem texto legível.",
+      "imagem_prompt": "Livro aberto do Missal com um marcador roxo sobre o altar e cinzas ao lado; sem texto legível. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "E diz: 'Convertei-vos e crede no Evangelho', ou 'Lembra-te de que és pó'."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-5.png",
+      "tela": "De onde vêm",
+      "fundo": "Ramos secos de palmeira queimando numa pequena bacia, cinzas sendo recolhidas; luz dourada.",
+      "imagem_prompt": "Ramos secos de palmeira queimando numa pequena bacia, cinzas sendo recolhidas; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "As cinzas costumam vir dos ramos abençoados no Domingo de Ramos do ano anterior."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/cinzas-008/cena-6.png",
+      "tela": "Sinal de penitência",
+      "fundo": "Lia e Vovó Rosa lado a lado de mãos juntas, cruz de cinza na testa dela, luz dourada pelo vitral.",
+      "imagem_prompt": "Lia e Vovó Rosa lado a lado de mãos juntas, cruz de cinza na testa dela, luz dourada pelo vitral. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "É sinal de penitência: reconhecer nossa fragilidade e voltar para Deus."
+    },
+    {
+      "type": "outro",
+      "title": "Cinza que lembra *quem somos*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "Um pouco de cinza, para começar a voltar.",
+      "tela": "Cinza que lembra quem somos"
+    }
+  ]
+}

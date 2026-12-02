@@ -1,0 +1,96 @@
+{
+	"id": "joana-darc-002",
+	"niche": "catolicismo",
+	"title": "Santa Joana d'Arc 1: vida e missão (Série Santos)",
+	"revisar": "REESCRITA NARRATIVA (2026-11-29, feedback do Guilherme: parecia linha do tempo). Abre no cerco de Orléans e fecha de volta nele; só 2 datas (1429, 1920). Regras da ficha mantidas: 'dizia ouvir vozes' (PC; CCC 67), nada da seção 3 como fato, sem leitura de fé. Fonte por afirmação (ficha pesquisa/2026-11-29-joana-darc-fontes.md; PC=processo de condenação, PN=processo de nulidade): Orléans cercada desde out/1428, chegada 29/04/1429, cerco levantado 8/05/1429 (PN, Dunois; crônicas), 'parecia perdida' é leitura narrativa do cerco; camponesa que não sabia ler (PC/PN); Domrémy, Lorena, rezava com a mãe (PC/PN; 'pastora' evitado); vozes e identificação com Miguel, Catarina e Margarida: ela contou (PC); 'segundo ela, mandavam socorrer o Delfim': depoimento dela (PC); Vaucouleurs: Baudricourt recusou e depois cedeu (PC/PN; mês exato a verificar, narração sem data); Chinon e encontro com o Delfim, exame de teólogos com parecer favorável (Poitiers, PN/PC); estandarte, preferi-lo à espada (PC, ela descreve; não 'comandou'); flecha em 7/05 e cerco levantado no dia seguinte, celebração em Orléans (PN, crônicas); Reims, coroação de Carlos VII com ela presente de estandarte (crônicas, PC; 'pouco depois' = julho/1429); fecho: canonizada em 1920 (bula Bento XV). Imagens: nenhuma é retrato em vida; 6 cenas com imagem_pendente a resolver com obra real ou foto do lugar, licença e URL registradas. Mudei nada na ordem das imagens. Ajustes da Sentinela (precisão): 'parecia perdida' no lugar de 'ia cair' (tela e fala); 'o parecer foi favorável' (exame dos teólogos, PN/PC) no lugar de 'aprovaram'; 'a luta decisiva' no lugar de 'a batalha'.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Série Santos",
+			"title": "Orléans *parecia perdida.* Então chegou uma camponesa.",
+			"narration": "Orléans estava cercada havia meses. Parecia perdida. Então chegou uma camponesa que não sabia ler."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/01-domremy.jpg",
+			"label": "Domrémy, Lorena",
+			"fonte_imagem": "imagem a definir: achar a obra real (Wikimedia/Gallica) ou foto do lugar com legenda verdadeira; NÃO rotular como Lenepveu",
+			"motion": "zoom-in",
+			"narration": "Joana era de Domrémy, na Lorena. Camponesa, rezava com a mãe. Até que algo mudou.",
+			"imagem_pendente": true
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/02-vozes.jpg",
+			"label": "Bastien-Lepage, Jeanne d'Arc, 1879",
+			"fonte_imagem": "Met Museum Open Access (CC0)",
+			"motion": "pan-right",
+			"narration": "Ela dizia ouvir vozes. Depois contou: eram São Miguel, Santa Catarina e Santa Margarida."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/03-vaucouleurs.jpg",
+			"label": "Vaucouleurs",
+			"fonte_imagem": "imagem a definir: achar a obra real (Wikimedia/Gallica) ou foto do lugar com legenda verdadeira; NÃO rotular como Lenepveu",
+			"motion": "zoom-in",
+			"narration": "Segundo ela, mandavam socorrer o Delfim. O capitão de Vaucouleurs recusou. Ela insistiu, e ele cedeu.",
+			"imagem_pendente": true
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/04-chinon.jpg",
+			"label": "Chinon",
+			"fonte_imagem": "imagem a definir: achar a obra real (Wikimedia/Gallica) ou foto do lugar com legenda verdadeira; NÃO rotular como Lenepveu",
+			"motion": "pan-left",
+			"narration": "Em Chinon, encontrou o Delfim. Antes de confiar nela, teólogos a examinaram. O parecer foi favorável.",
+			"imagem_pendente": true
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/05-estandarte.jpg",
+			"label": "Miniatura, Martin Le Franc, c. 1451",
+			"fonte_imagem": "BnF Gallica, Le Champion des Dames (verificar cota)",
+			"motion": "zoom-in",
+			"narration": "Mandou fazer um estandarte. Dizia preferi-lo à espada. E com ele à frente, os soldados marcharam."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/06-orleans.jpg",
+			"label": "Lenepveu, Joana diante de Orléans, 1886-1890",
+			"fonte_imagem": "Panthéon de Paris, painel confirmado pela Sentinela; Wikimedia Commons",
+			"motion": "pan-right",
+			"narration": "Em 1429, chegou a Orléans, cercada havia meses. E foi aí que a luta decisiva começou."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/07-cerco.jpg",
+			"label": "Orléans, 1429",
+			"fonte_imagem": "imagem a definir: achar a obra real (Wikimedia/Gallica) ou foto do lugar com legenda verdadeira; NÃO rotular como Lenepveu",
+			"motion": "zoom-in",
+			"narration": "Uma flecha a feriu. No dia seguinte, levantaram o cerco. Orléans comemora até hoje.",
+			"imagem_pendente": true
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/08-reims.jpg",
+			"label": "Ingres, Jeanne d'Arc au sacre de Charles VII, 1854",
+			"fonte_imagem": "Louvre / Wikimedia Commons",
+			"motion": "zoom-out",
+			"narration": "Pouco depois, em Reims, o Delfim virou rei, Carlos VII. Ela estava lá, de estandarte."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-darc/09-licao.jpg",
+			"label": "Lenepveu, Sagração em Reims, 1886-1890",
+			"fonte_imagem": "Panthéon de Paris, painel confirmado pela Sentinela; Wikimedia Commons",
+			"motion": "zoom-in",
+			"narration": "A cidade que parecia perdida não caiu. Uma camponesa que não sabia ler virou história."
+		},
+		{
+			"type": "outro",
+			"title": "Parte 2: *o processo*",
+			"subtitle": "Série Santos",
+			"narration": "A Igreja a canonizou em 1920. Mas antes disso, veio o processo. Parte dois."
+		}
+	]
+}

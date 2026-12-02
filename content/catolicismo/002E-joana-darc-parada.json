@@ -1,0 +1,94 @@
+{
+	"id": "joana-darc-002-E",
+	"niche": "catolicismo",
+	"title": "Santa Joana d'Arc 1 [imagem parada 3D, abertura C]",
+	"revisar": "Nova abertura C (pedido do Guilherme): apresenta a personagem e cria pergunta. Fatos: ~17 anos (nasceu c.1412; 1429), não sabia ler (PC/PN), Guerra dos Cem Anos. Cena final trocada para não depender da abertura antiga. Aguarda Sentinela.",
+	"scenes": [
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-parada/00.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA",
+			"narration": "Como uma camponesa que não sabia ler virou heroína da França? Esta é Joana d'Arc.",
+			"motion": "zoom-in"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/01-domremy.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Joana era de Domrémy, na Lorena. Camponesa, rezava com a mãe. Até que algo mudou."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/02-vozes.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-right",
+			"narration": "Ela dizia ouvir vozes. Depois contou: eram São Miguel, Santa Catarina e Santa Margarida."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/03-vaucouleurs.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Segundo ela, mandavam socorrer o Delfim. O capitão de Vaucouleurs recusou. Ela insistiu, e ele cedeu."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/04-chinon.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-left",
+			"narration": "Em Chinon, encontrou o Delfim. Antes de confiar nela, teólogos a examinaram. O parecer foi favorável."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/05-estandarte.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Mandou fazer um estandarte. Dizia preferi-lo à espada. E com ele à frente, os soldados marcharam."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/06-orleans.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-right",
+			"narration": "Em 1429, chegou a Orléans, cercada havia meses. E foi aí que a luta decisiva começou."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/07-cerco.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Uma flecha a feriu. No dia seguinte, levantaram o cerco. Orléans comemora até hoje."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/08-reims.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-out",
+			"narration": "Pouco depois, em Reims, o Delfim virou rei, Carlos VII. Ela estava lá, de estandarte."
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/joana-3d/09-licao.jpg",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Orléans não caiu. Joana d'Arc entrou para a história."
+		},
+		{
+			"type": "outro",
+			"title": "Parte 2: *o processo*",
+			"subtitle": "Série Santos",
+			"narration": "A Igreja a canonizou em 1920. Mas antes disso, veio o processo. Parte dois."
+		}
+	]
+}

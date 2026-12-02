@@ -1,0 +1,108 @@
+{
+  "id": "ariane-5-012",
+  "niche": "programacao",
+  "title": "Bug do foguete: o copo que transbordou",
+  "fontes": [
+    "Comissão de inquérito (Lions), 'Ariane 5 Flight 501 Failure: Report by the Inquiry Board', 19/07/1996 (ESA, esamultimedia.esa.int/docs/esa-x-1819eng.pdf) — link a confirmar"
+  ],
+  "revisar": "CONFIRMAR no relatório: (a) voo inaugural em 4/06/1996, destruição cerca de 37 segundos após a decolagem; (b) programa de navegação reaproveitado da Ariane quatro; (c) conversão de um número grande (64 bits) para um menor (16 bits) estourou; (d) navegação principal e reserva rodavam o mesmo programa e falharam juntas; (e) o foguete saiu da rota e se autodestruiu; (f) a causa raiz: o trecho não foi testado com a trajetória da Ariane cinco. Não citei valores em dinheiro. Analogia jarra/copinho é do canal. Molde do 008b (aprovado). Fala sem sigla soletrada; poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem (ver 008b). Imagens não geradas. VERIFICADO (Sentinela, 2026-12-01, relatório Lions aberto): 4/06/1996, falha cerca de H0+37 s; conversão de ponto flutuante de 64 bits para inteiro de 16 bits com sinal; SRI da Ariane 5 praticamente igual ao da Ariane 4; dois SRI com hardware e software idênticos, o reserva parou primeiro; autodestruição correta. Nenhuma correção necessária.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Bug do foguete: *o copo que transbordou*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Foguete explodindo no céu em câmera lenta, joaninha olhando de longe com os olhos arregalados.",
+      "narration": "Um foguete explodiu 37 segundos após decolar. Por causa de um número.",
+      "src": "media/programacao/ariane-5-012/cena-0.png"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-1.png",
+      "tela": "Foguete novo, programa velho",
+      "fundo": "Dois foguetes lado a lado, o antigo e o novo, e um disco de programa passando de um para o outro.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Dois foguetes lado a lado, o antigo e o novo, e um disco de programa passando de um para o outro. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "A Ariane cinco reaproveitou um programa da Ariane quatro, que era mais lenta."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-2.png",
+      "tela": "Número grande, caixa pequena",
+      "fundo": "Caixa pequena recebendo um número gigante, que não cabe.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Caixa pequena recebendo um número gigante, que não cabe. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "O programa guardava um valor numa caixa pequena demais. Cabia na Ariane quatro."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-3.png",
+      "tela": "A jarra no copinho",
+      "fundo": "Jarra grande despejando água num copinho que transborda.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Jarra grande despejando água num copinho que transborda. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "É como despejar uma jarra num copinho. O resto transborda."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-4.png",
+      "tela": "O número passou do limite",
+      "fundo": "Medidor de velocidade disparando para além do máximo, luzes de erro.",
+      "character": {
+        "pose": "brava",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: brava. Fundo: Medidor de velocidade disparando para além do máximo, luzes de erro. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "A Ariane cinco era mais rápida. O número passou do limite, e a navegação parou."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-5.png",
+      "tela": "Sem rumo",
+      "fundo": "Foguete inclinado, perdido no céu, com sinal de autodestruição piscando.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Foguete inclinado, perdido no céu, com sinal de autodestruição piscando. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "O reserva, com o mesmo programa, parou também. O foguete se autodestruiu."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/ariane-5-012/cena-6.png",
+      "tela": "Testar no cenário novo",
+      "fundo": "Joaninha com prancheta de testes ao lado do foguete novo.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Joaninha com prancheta de testes ao lado do foguete novo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Faltou testar o programa velho com as condições do foguete novo."
+    },
+    {
+      "type": "outro",
+      "title": "Código reaproveitado precisa de *teste novo*.",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Código reaproveitado precisa de teste novo. Segue o Bug de Produção."
+    }
+  ],
+  "voice": "chatterbox:fenrir"
+}

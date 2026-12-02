@@ -1,0 +1,84 @@
+{
+  "id": "natal-013",
+  "niche": "catolicismo",
+  "title": "Tempos da Igreja 2: o Natal",
+  "fontes": [
+    "Catecismo da Igreja Católica §522-526 (Natal: §525 'Jesus nasceu na humildade de uma estrebaria, numa família pobre; humildes pastores são as primeiras testemunhas') — vatican.va, a confirmar o texto",
+    "Evangelho de Lucas 2,1-20 (manjedoura, pastores) — a confirmar a tradução",
+    "Normas Universais do Ano Litúrgico, nº 32-38 (Tempo do Natal vai até o Batismo do Senhor) — a confirmar",
+    "Etimologia: 'Natal' do latim natalis (nascimento) — a confirmar; NÃO citar a origem da data de 25/12 (debatida; evitar 'festa pagã adaptada')"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) 'a Bíblia não informa o dia do nascimento' (Lc 2 e Mt 2 não dão data); (b) '25 de dezembro é a data em que a Igreja celebra' (não afirmo que seja a data histórica, nem a origem); (c) 'foi colocado numa manjedoura; os primeiros avisados foram pastores' (Lc 2,7-20); (d) 'Natal mostra a humildade: estrebaria, família pobre, pastores' (CIC §525); (e) 'tempo do Natal vai até o Batismo do Senhor' (Normas 33; conferir o fim do tempo); (f) fecho 'não sabemos o dia' = editorial coerente com (a). IMAGEM: manjedoura VAZIA sob luz dourada, estrela, pastores e ovelhas; sem Menino, sem Maria e sem José. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria, José ou anjos; SEM o Menino Jesus (manjedoura vazia sob luz dourada); só luz dourada, estrela, vela, mãos, objetos, pastores, ovelhas e Magos (humanos); Lia e Vovó Rosa conforme as fichas; sem sigla; imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Fecho/título/tela: 'A Bíblia não dá o dia'. Estrela tirada da cena 3 (Lucas não cita estrela; ela é de Mateus). Publicar antes de 25/12. CIC 525 e Lc 2 conferidos.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Tempos da Igreja",
+      "title": "Jesus nasceu mesmo *em 25 de dezembro*?",
+      "src": "media/catolicismo/natal-013/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, um presépio simples com manjedoura vazia sob uma estrela dourada, ovelhinhas e uma luz quente; Lia com a cabeça inclinada, curiosa, Vovó Rosa sorrindo. Manjedoura vazia, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, um presépio simples com manjedoura vazia sob uma estrela dourada, ovelhinhas e uma luz quente; Lia com a cabeça inclinada, curiosa, Vovó Rosa sorrindo. Manjedoura vazia, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Jesus nasceu mesmo em 25 de dezembro? A Bíblia não diz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-1.png",
+      "tela": "A Bíblia não diz",
+      "fundo": "Um livro aberto sobre uma mesa com um calendário sem nenhum dia marcado e um ponto de interrogação de luz sobre as páginas.",
+      "imagem_prompt": "Um livro aberto sobre uma mesa com um calendário sem nenhum dia marcado e um ponto de interrogação de luz sobre as páginas. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Nem o Evangelho de Lucas nem o de Mateus informam o dia do nascimento."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-2.png",
+      "tela": "A data celebrada",
+      "fundo": "Calendário de dezembro com o dia 25 destacado em dourado e uma estrela acima; luz suave.",
+      "imagem_prompt": "Calendário de dezembro com o dia 25 destacado em dourado e uma estrela acima; luz suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "O dia 25 de dezembro é a data em que a Igreja celebra o Natal."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-3.png",
+      "tela": "O que o Evangelho conta",
+      "fundo": "Uma manjedoura de madeira vazia num estábulo simples sob luz dourada. Manjedoura vazia, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Uma manjedoura de madeira vazia num estábulo simples sob luz dourada. Manjedoura vazia, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "Lucas conta que ele foi colocado numa manjedoura, e os primeiros avisados foram pastores."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-4.png",
+      "tela": "Os pastores",
+      "fundo": "Pastores humanos chibi com ovelhas num campo à noite, olhando para um grande clarão de luz dourada no céu; sem anjos e sem rostos divinos.",
+      "imagem_prompt": "Pastores humanos chibi com ovelhas num campo à noite, olhando para um grande clarão de luz dourada no céu; sem anjos e sem rostos divinos. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "Pastores simples, que cuidavam de ovelhas à noite."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-5.png",
+      "tela": "A humildade",
+      "fundo": "Estábulo humilde com palha, uma manjedoura vazia e uma lanterna acesa, luz dourada. Manjedoura vazia, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Estábulo humilde com palha, uma manjedoura vazia e uma lanterna acesa, luz dourada. Manjedoura vazia, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Para a Igreja, o Natal mostra a humildade: estrebaria, pobreza e pastores como primeiras testemunhas."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/natal-013/cena-6.png",
+      "tela": "Natal é nascimento",
+      "fundo": "Lia e Vovó Rosa montando um presépio com manjedoura vazia, ovelhinhas e uma estrela; sorrisos. Manjedoura vazia, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Lia e Vovó Rosa montando um presépio com manjedoura vazia, ovelhinhas e uma estrela; sorrisos. Manjedoura vazia, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "A palavra Natal vem do latim e quer dizer nascimento."
+    },
+    {
+      "type": "outro",
+      "title": "A Bíblia não dá o dia. *Celebramos o fato*",
+      "subtitle": "Tempos da Igreja",
+      "narration": "A Bíblia não dá o dia. Celebramos o fato.",
+      "tela": "A Bíblia não dá o dia. Celebramos o fato"
+    }
+  ]
+}

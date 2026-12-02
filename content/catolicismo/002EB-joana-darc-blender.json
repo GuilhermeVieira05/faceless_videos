@@ -1,0 +1,103 @@
+{
+	"id": "joana-darc-002-EB",
+	"niche": "catolicismo",
+	"title": "Santa Joana d'Arc 1 [Blender 2.5D, abertura B]",
+	"revisar": "Nova abertura B (pedido do Guilherme): apresenta a personagem e cria pergunta. Fatos: ~17 anos (nasceu c.1412; 1429), não sabia ler (PC/PN), Guerra dos Cem Anos. Cena final trocada para não depender da abertura antiga. Aguarda Sentinela.",
+	"scenes": [
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/00.mp4",
+			"kind": "video",
+			"label": "Santa Joana d'Arc",
+			"fonte_imagem": "gerada por IA",
+			"narration": "Em 1429, ela tinha cerca de 17 anos, não sabia ler, e a França estava perdendo a guerra. Quem era Joana d'Arc?"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/01.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Joana era de Domrémy, na Lorena. Camponesa, rezava com a mãe. Até que algo mudou.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/02.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-right",
+			"narration": "Ela dizia ouvir vozes. Depois contou: eram São Miguel, Santa Catarina e Santa Margarida.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/03.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Segundo ela, mandavam socorrer o Delfim. O capitão de Vaucouleurs recusou. Ela insistiu, e ele cedeu.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/04.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-left",
+			"narration": "Em Chinon, encontrou o Delfim. Antes de confiar nela, teólogos a examinaram. O parecer foi favorável.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/05.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Mandou fazer um estandarte. Dizia preferi-lo à espada. E com ele à frente, os soldados marcharam.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/06.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "pan-right",
+			"narration": "Em 1429, chegou a Orléans, cercada havia meses. E foi aí que a luta decisiva começou.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/07.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Uma flecha a feriu. No dia seguinte, levantaram o cerco. Orléans comemora até hoje.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/08.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-out",
+			"narration": "Pouco depois, em Reims, o Delfim virou rei, Carlos VII. Ela estava lá, de estandarte.",
+			"kind": "video"
+		},
+		{
+			"type": "media",
+			"src": "media/catolicismo/ep1-blender/09.mp4",
+			"label": "Ilustração 3D",
+			"fonte_imagem": "gerada por IA (teste interno)",
+			"motion": "zoom-in",
+			"narration": "Orléans não caiu. Uma camponesa que não sabia ler virou história.",
+			"kind": "video"
+		},
+		{
+			"type": "outro",
+			"title": "Parte 2: *o processo*",
+			"subtitle": "Série Santos",
+			"narration": "A Igreja a canonizou em 1920. Mas antes disso, veio o processo. Parte dois."
+		}
+	]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "epifania-014",
+  "niche": "catolicismo",
+  "title": "Tempos da Igreja 3: a Epifania e os Magos",
+  "fontes": [
+    "Evangelho de Mateus 2,1-12 (Magos do Oriente, estrela, presentes: ouro, incenso e mirra; sem número nem título de reis) — a confirmar a tradução",
+    "Catecismo da Igreja Católica §528 (Epifania: manifestação de Jesus como Messias de Israel, Filho de Deus e Salvador do mundo; os Magos, primícias das nações) e §522-526 — vatican.va, a confirmar o texto",
+    "CNBB: Epifania no Brasil celebrada no domingo entre 2 e 8 de janeiro — a confirmar o documento/calendário",
+    "Tradição sobre os três presentes (ouro=realeza, incenso=divindade, mirra=paixão): fonte patrística a confirmar (Orígenes, Contra Celso 1,60) — fala marca como 'tradicionalmente'"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) Mt 2 diz 'Magos do Oriente' (não 'reis', nem o número); fala só 'Magos'; (b) 'três' vem da tradição, pelos três presentes (fala diz isso); (c) 'tradicionalmente lembram realeza, divindade e sofrimento' (tradição, não Mt); (d) 'Epifania = manifestação' e 'também para além de Israel' (CIC §528); (e) data: fala diz só 'num domingo do início de janeiro' (CNBB a confirmar; tradicional 6/01); (f) sem 'festa pagã'. IMAGEM: Magos HUMANOS chibi, presentes, estrela; manjedoura vazia, sem Menino, sem Maria e sem José. Nomes Gaspar, Melchior e Baltazar NÃO usados (tradição tardia). Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria, José ou anjos; SEM o Menino Jesus (manjedoura vazia sob luz dourada); só luz dourada, estrela, vela, mãos, objetos, pastores, ovelhas e Magos (humanos); Lia e Vovó Rosa conforme as fichas; sem sigla; imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Imagens: cena 1 sem número definido de Magos; cena 5 diante de uma casa (Mt 2,11), sem manjedoura. Fala conferida (CIC 528); 'sofrimento' pode ser 'paixão/morte'. Epifania 2027: domingo 03/01.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Tempos da Igreja",
+      "title": "Quantos Magos *visitaram Jesus*?",
+      "src": "media/catolicismo/epifania-014/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, um presépio com uma estrela dourada e figuras de Magos de turbante levando presentes; Lia contando nos dedos, curiosa, Vovó Rosa sorrindo. Manjedoura vazia, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, um presépio com uma estrela dourada e figuras de Magos de turbante levando presentes; Lia contando nos dedos, curiosa, Vovó Rosa sorrindo. Manjedoura vazia, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Quantos Magos visitaram Jesus? A Bíblia não diz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-1.png",
+      "tela": "Magos do Oriente",
+      "fundo": "Silhuetas de viajantes humanos de turbante e capas coloridas em fila, com camelos, num deserto à noite, seguindo uma estrela dourada brilhante; número indefinido, sem contagem clara.",
+      "imagem_prompt": "Silhuetas de viajantes humanos de turbante e capas coloridas em fila, com camelos, num deserto à noite, seguindo uma estrela dourada brilhante; número indefinido, sem contagem clara. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "O Evangelho de Mateus fala de Magos do Oriente que seguiram uma estrela."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-2.png",
+      "tela": "Sem número",
+      "fundo": "Livro aberto de Mateus sobre uma mesa, com uma estrela de luz pairando; um ponto de interrogação dourado sobre as páginas.",
+      "imagem_prompt": "Livro aberto de Mateus sobre uma mesa, com uma estrela de luz pairando; um ponto de interrogação dourado sobre as páginas. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Mateus não diz que eram reis, nem quantos eram."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-3.png",
+      "tela": "Por que três?",
+      "fundo": "Três presentes sobre uma almofada: uma caixinha de ouro, um turíbulo pequeno e um frasco de mirra, luz dourada.",
+      "imagem_prompt": "Três presentes sobre uma almofada: uma caixinha de ouro, um turíbulo pequeno e um frasco de mirra, luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "A ideia de três vem da tradição, por causa de três presentes."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-4.png",
+      "tela": "Os presentes",
+      "fundo": "Close dos presentes: barras de ouro, fumaça de incenso subindo e um frasco de mirra; luz dourada quente.",
+      "imagem_prompt": "Close dos presentes: barras de ouro, fumaça de incenso subindo e um frasco de mirra; luz dourada quente. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "Ouro, incenso e mirra. Tradicionalmente, lembram realeza, divindade e sofrimento."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-5.png",
+      "tela": "Manifestação",
+      "fundo": "Magos chibi ajoelhados diante da porta de uma casa simples iluminada por uma luz dourada que vem do alto, presentes no chão. Sem manjedoura, sem o Menino, sem Maria e sem José. ",
+      "imagem_prompt": "Magos chibi ajoelhados diante da porta de uma casa simples iluminada por uma luz dourada que vem do alto, presentes no chão. Sem manjedoura, sem o Menino, sem Maria e sem José.  Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Epifania quer dizer manifestação: Jesus se revela também para além de Israel."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/epifania-014/cena-6.png",
+      "tela": "Quando é",
+      "fundo": "Calendário de janeiro com um domingo destacado em dourado e uma estrela; Lia e Vovó Rosa sorrindo.",
+      "imagem_prompt": "Calendário de janeiro com um domingo destacado em dourado e uma estrela; Lia e Vovó Rosa sorrindo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "No Brasil, a Epifania é celebrada num domingo do início de janeiro."
+    },
+    {
+      "type": "outro",
+      "title": "Magos, não reis. *O número, só a tradição*",
+      "subtitle": "Tempos da Igreja",
+      "narration": "Eram Magos. O número, só a tradição conta.",
+      "tela": "Magos, não reis. O número, só a tradição"
+    }
+  ]
+}

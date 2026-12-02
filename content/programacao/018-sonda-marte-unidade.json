@@ -1,0 +1,114 @@
+{
+  "id": "sonda-marte-018",
+  "niche": "programacao",
+  "title": "A sonda de Marte perdida por causa de uma unidade",
+  "fontes": [
+    "NASA, 'Mars Climate Orbiter Mishap Investigation Board: Phase I Report' (nov/1999) — link a confirmar (nasa.gov / sunnyday.mit.edu/accidents/MCO_report.pdf)",
+    "NASA/JPL, comunicado de 30/09/1999 sobre a causa (libras-força x newtons) — a confirmar",
+    "NASA/JPL, press kit 'Mars Climate Orbiter Arrival' (https://www.jpl.nasa.gov/news/press_kits/mcoarrivehq.pdf), seção 'Mars 98 Project': US$193,1 mi de desenvolvimento + US$42,8 mi de operações = US$235,9 mi para as DUAS naves (Orbiter e Polar Lander), sem foguetes nem Deep Space 2 — NÃO é o custo só do Orbiter",
+    "NASA/JPL, página da missão (https://www.jpl.nasa.gov/missions/mars-climate-orbiter/): falha de navegação por não converter unidades inglesas para métricas; último contato em 23/09/1999",
+    "NASA, relatório do conselho de investigação, Fase II (https://discovery.larc.nasa.gov/PDF_FILES/mars_climate_orbiter_phaseII.pdf): periapse prevista de 226 km; real estimada em cerca de 57 km, baixa demais para a nave sobreviver"
+  ],
+  "revisar": "CHECAR FATOS (de memória; conferir no relatório da NASA): (a) a sonda se perdeu ao chegar a Marte, em 23/09/1999; (b) o software de solo (da Lockheed Martin) entregava o empuxo dos propulsores em libras-força por segundo; o software de navegação da NASA esperava newtons por segundo; (c) custo cerca de US$125 milhões (fala diz 'cento e vinte e cinco milhões de dólares'; conferir se o valor é só da sonda ou da missão); (d) 'pouco a pouco a rota saiu do planejado': erro acumulado a cada ajuste; (e) NÃO citei empresas na fala; só 'dois times'. O QUE UM SÊNIOR PODERIA CONTESTAR: o relatório aponta também falhas de processo e de verificação, não só 'a unidade'; 'ninguém converteu' simplifica. Molde do 014/008b. Fala sem sigla. Poses surpresa/brava/chorando/aliviada dependem do mapeamento do Engrenagem. Imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Relatório da NASA (Fase I): impulso em libras-força-segundo x newton-segundo; valores 4,45 vezes menores; custo não consta no relatório; fontes secundárias dão US$327,6 mi para a missão (125 mi é número de imprensa para a sonda): fala usa 'mais de trezentos milhões' (conferir a fonte do 327,6 antes de publicar). ETAPA 2026-12-02: CUSTO: nenhuma fonte primária dá o custo só da sonda. O press kit da NASA dá US$235,9 mi (desenvolvimento + operações) para Orbiter e Polar Lander juntos, sem lançamento; o US$327,6 mi (que inclui lançamento) e o US$125 mi vêm de fontes secundárias/imprensa e valem para programa/sonda sem fonte oficial. DECISÃO: tirei todo valor em dólar da fala, da tela e do gancho. Se o Guilherme quiser número, usar 'a missão custou centenas de milhões de dólares' com a fonte do press kit. Periapse 226 km x 57 km confirmada no relatório da Fase II.",
+  "voice": "chatterbox:fenrir",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Bug de Produção",
+      "title": "Sonda da NASA: *perdida por uma unidade*",
+      "character": {
+        "pose": "surpresa",
+        "lado": "direita"
+      },
+      "fundo": "Joaninha olhando para o céu estrelado, com uma sonda espacial pequenina passando de lado perto de um planeta vermelho.",
+      "narration": "Uma unidade de medida derrubou uma sonda da NASA.",
+      "src": "media/programacao/sonda-marte-018/cena-0.png",
+      "tela": "Sonda da NASA: perdida por uma unidade"
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-1.png",
+      "tela": "Marte, 1999",
+      "fundo": "Sonda espacial chegando perto de Marte, joaninha de capacete de astronauta acenando da Terra num painel de controle.",
+      "character": {
+        "pose": "apontando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Sonda espacial chegando perto de Marte, joaninha de capacete de astronauta acenando da Terra num painel de controle. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Em 1999, uma sonda da NASA chegava a Marte."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-2.png",
+      "tela": "Libras x newtons",
+      "fundo": "Dois cartazes lado a lado, um com uma balança antiga e outro com uma maçã, cada um com um símbolo diferente; joaninha confusa no meio.",
+      "character": {
+        "pose": "pensando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: pensando. Fundo: Dois cartazes lado a lado, um com uma balança antiga e outro com uma maçã, cada um com um símbolo diferente; joaninha confusa no meio. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "Um software entregava o impulso em libras-segundo. O da NASA esperava newtons-segundo."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-3.png",
+      "tela": "Ninguém converteu",
+      "fundo": "Uma planilha enorme com números normais, e um fio solto ligando duas máquinas diferentes; joaninha coçando a cabeça.",
+      "character": {
+        "pose": "surpresa",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: surpresa. Fundo: Uma planilha enorme com números normais, e um fio solto ligando duas máquinas diferentes; joaninha coçando a cabeça. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-left",
+      "narration": "Ninguém converteu. Os valores saíam mais de quatro vezes menores."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-4.png",
+      "tela": "A rota desviou",
+      "fundo": "Uma linha de trajetória tracejada saindo pouco a pouco da linha certa em direção a Marte, joaninha apontando o desvio.",
+      "character": {
+        "pose": "apontando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: apontando. Fundo: Uma linha de trajetória tracejada saindo pouco a pouco da linha certa em direção a Marte, joaninha apontando o desvio. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-in",
+      "narration": "Pouco a pouco, a rota saiu do planejado. A sonda chegou perto demais."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-5.png",
+      "tela": "Sonda perdida",
+      "fundo": "Uma pequena sonda perdida brilhando perto da atmosfera do planeta vermelho, joaninha de cabeça baixa na mesa de controle.",
+      "character": {
+        "pose": "chorando",
+        "lado": "esquerda"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: chorando. Fundo: Uma pequena sonda perdida brilhando perto da atmosfera do planeta vermelho, joaninha de cabeça baixa na mesa de controle. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "pan-right",
+      "narration": "Ela se perdeu ao chegar a Marte, em setembro de 1999."
+    },
+    {
+      "type": "media",
+      "src": "media/programacao/sonda-marte-018/cena-6.png",
+      "tela": "Escreva a unidade",
+      "fundo": "Joaninha com uma caneta gigante escrevendo 'm' e 'kg' ao lado de um número num quadro-negro.",
+      "character": {
+        "pose": "comemorando",
+        "lado": "direita"
+      },
+      "imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png), pose: comemorando. Fundo: Joaninha com uma caneta gigante escrevendo 'm' e 'kg' ao lado de um número num quadro-negro. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+      "motion": "zoom-out",
+      "narration": "O erro não estava na conta. Estava na unidade que ninguém conferiu."
+    },
+    {
+      "type": "outro",
+      "title": "Sempre escreva a *unidade*",
+      "subtitle": "Segue @bugdeproducao",
+      "narration": "Sempre escreva a unidade. Segue o Bug de Produção.",
+      "exaggeration": 0.35
+    }
+  ]
+}

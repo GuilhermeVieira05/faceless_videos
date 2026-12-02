@@ -1,0 +1,83 @@
+{
+  "id": "genuflexao-006",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 3: a genuflexão",
+  "fontes": [
+    "Instrução Geral do Missal Romano (IGMR) nº 274: genuflexão = dobrar o joelho direito até o chão, significa adoração, reservada ao Santíssimo Sacramento e à santa Cruz (da adoração na Sexta-feira da Paixão até a Vigília Pascal) — link a confirmar",
+    "Catecismo da Igreja Católica §1374 (presença real de Cristo na Eucaristia) e §1378-1379 (culto à Eucaristia; reserva no sacrário); §1418 (adoração) — links a confirmar em vatican.va",
+    "Código de Direito Canônico, cân. 938 §2 (sacrário em lugar destacado) — a confirmar, só apoio"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) IGMR 274 (definição, 'adoração', objeto: Santíssimo e Cruz); (b) a fala diz 'sacrário, onde a Eucaristia fica guardada': CIC §1379; (c) 'a Igreja ensina que, na Eucaristia, Cristo está presente de verdade': CIC §1374 (fórmula 'verdadeiramente, realmente e substancialmente'); (d) Sexta-feira Santa: IGMR 274 menciona a genuflexão diante da Cruz; conferir o texto do Missal para o rito da adoração; (e) pessoas que não conseguem dobrar o joelho: não incluí na fala; conferir se vale citar 'inclinação profunda' (IGMR 275). Sem datas. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. OK; IGMR 274 e CIC 1374/1379 conferem (IGMR 274 por fonte secundária).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "Por que a Igreja faz a *genuflexão*?",
+      "src": "media/catolicismo/genuflexao-006/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, Vovó Rosa dobrando o joelho direito ao passar diante de um sacrário dourado com lamparina vermelha acesa; Lia olhando curiosa, luz dourada pelo vitral.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, Vovó Rosa dobrando o joelho direito ao passar diante de um sacrário dourado com lamparina vermelha acesa; Lia olhando curiosa, luz dourada pelo vitral. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Ao entrar na igreja, muita gente dobra o joelho. Mas por quê?"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-1.png",
+      "tela": "É a genuflexão",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) de lado, Vovó Rosa com o joelho direito tocando o chão, mãos no coração, luz dourada suave.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) de lado, Vovó Rosa com o joelho direito tocando o chão, mãos no coração, luz dourada suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "É a genuflexão: dobrar o joelho direito até o chão."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-2.png",
+      "tela": "Significa adoração",
+      "fundo": "Mãos juntas em oração diante de uma cruz dourada iluminada, sem rosto, luz dourada vindo de cima.",
+      "imagem_prompt": "Mãos juntas em oração diante de uma cruz dourada iluminada, sem rosto, luz dourada vindo de cima. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Para a Igreja, esse gesto significa adoração."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-3.png",
+      "tela": "O sacrário",
+      "fundo": "Close do sacrário dourado fechado com uma lamparina vermelha acesa ao lado, flores brancas, igreja em penumbra; sem figuras.",
+      "imagem_prompt": "Close do sacrário dourado fechado com uma lamparina vermelha acesa ao lado, flores brancas, igreja em penumbra; sem figuras. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "Por isso, ele é feito diante do sacrário, onde a Eucaristia fica guardada."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-4.png",
+      "tela": "Presença real",
+      "fundo": "Hóstia pequena e luminosa dentro de um ostensório dourado, raios de luz dourada em volta; sem figura humana.",
+      "imagem_prompt": "Hóstia pequena e luminosa dentro de um ostensório dourado, raios de luz dourada em volta; sem figura humana. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "A Igreja ensina que, na Eucaristia, Cristo está presente de verdade."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-5.png",
+      "tela": "Também diante da cruz",
+      "fundo": "Cruz de madeira simples sobre um tecido roxo diante de um altar sóbrio, mãos de fiéis ajoelhadas ao redor; luz dourada.",
+      "imagem_prompt": "Cruz de madeira simples sobre um tecido roxo diante de um altar sóbrio, mãos de fiéis ajoelhadas ao redor; luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Na Sexta-feira Santa, o gesto também é feito na adoração da cruz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/genuflexao-006/cena-6.png",
+      "tela": "Um gesto simples",
+      "fundo": "Lia imitando Vovó Rosa, dobrando o joelho com cuidado, as duas sorrindo ao lado do banco da igreja.",
+      "imagem_prompt": "Lia imitando Vovó Rosa, dobrando o joelho com cuidado, as duas sorrindo ao lado do banco da igreja. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "É um gesto simples que o corpo faz para dizer: eu adoro."
+    },
+    {
+      "type": "outro",
+      "title": "Dobrar o joelho é *adorar*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "Dobrar o joelho é um jeito de adorar.",
+      "tela": "Dobrar o joelho é adorar"
+    }
+  ]
+}

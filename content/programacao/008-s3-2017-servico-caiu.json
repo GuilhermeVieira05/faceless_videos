@@ -1,0 +1,63 @@
+{
+	"id": "s3-queda-008",
+	"niche": "programacao",
+	"title": "O serviço caiu: S3 em 2017",
+	"fontes": [
+		"https://aws.amazon.com/message/41926/"
+	],
+	"revisar": "Caso real, relato oficial da AWS (https://aws.amazon.com/message/41926/): 28/02/2017, us-east-1; engenheiro autorizado depurava o subsistema de cobrança e rodou comando com entrada errada, removendo mais servidores do que o pretendido; subsistemas de índice e posicionamento caíram e reiniciaram mais devagar que o esperado; APIs GET/LIST/DELETE voltaram em cerca de 3h41 e o S3 completo em ~4h17 (por isso 'mais de 4 horas' no gancho; os tempos exatos não estão na fala por limite de duração); muitos sites e apps pararam; o painel de status da AWS dependia do S3; mudanças: remoção mais lenta com piso mínimo e painel de status em várias regiões. 'Erro de digitação' = entrada incorreta do comando (palavras da AWS: 'input incorrectly entered'; conferir). Sem nome do engenheiro e sem números além dos fornecidos. O código da cena 6 é ilustrativo, não é o código da AWS. A lição (comando de manutenção é deploy; painel não depende do que monitora) é editorial do canal. Imagens: joaninha 3D chibi descrita no imagem_prompt conforme a nota personagens; não usei o campo character (a joaninha já vem desenhada na imagem, para não duplicar). Guilherme: conferir se 'erro de digitação' no gancho está ok.",
+	"scenes": [
+		{
+			"type": "hook",
+			"tag": "Bug de Produção",
+			"title": "Um *erro de digitação* derrubou boa parte da internet.",
+			"narration": "Um erro de digitação derrubou boa parte da internet por mais de 4 horas."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/s3-queda-008/cena-1.png",
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png) Cena: a joaninha digitando um comando num teclado gigante, com cara de concentrada, e um único botão de servidor piscando em vermelho ao fundo. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "2017. Um engenheiro do S3 depurava a cobrança e rodou um comando com a entrada errada."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/s3-queda-008/cena-2.png",
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png) Cena: a joaninha de olhos arregalados vendo uma fileira de torres de servidores apagando uma a uma, luzes ficando escuras. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-in",
+			"narration": "Saíram do ar mais servidores do que o pretendido. Índice e posicionamento caíram e precisaram reiniciar."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/s3-queda-008/cena-3.png",
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png) Cena: a joaninha de mãos na cabeça diante de telas de sites e apps fora do ar, com ícones de erro, e um painel de status apagado ao lado. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "pan-right",
+			"narration": "Sites e apps pararam por horas. Até o painel de status da AWS dependia do S3."
+		},
+		{
+			"type": "media",
+			"src": "media/programacao/s3-queda-008/cena-4.png",
+			"imagem_prompt": "Joaninha mascote do Bug de Produção (3D chibi estilo Pixar: cabeça grande e redonda com pelo castanho, olhos grandes castanhos, óculos redondos dourados, antenas com bolinhas laranja, corpo vermelho com bolinhas pretas, bracinhos e pernas curtas, sapatinhos vermelhos; ref public/personagem/joaninha/joaninha-ficha.png) Cena: a joaninha pensativa, com uma lupa, olhando uma torre de servidores lenta sendo removida aos poucos, com uma linha mínima marcada no chão, e um painel de status em várias nuvens. Sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda.",
+			"motion": "zoom-out",
+			"narration": "A AWS mudou: remoção mais lenta, com piso mínimo, e painel de status em várias regiões."
+		},
+		{
+			"type": "code",
+			"label": "A lição",
+			"tone": "good",
+			"filename": "maintenance.ts",
+			"code": "function removeServers(all, n) {\n  if (all.length - n < MIN_CAPACITY) {\n    throw new Error('abaixo do piso');\n  }\n  return removeGradually(n);\n}",
+			"highlight": [
+				2,
+				3
+			],
+			"narration": "Limite o estrago: remova aos poucos, com piso mínimo e confirmação."
+		},
+		{
+			"type": "outro",
+			"title": "Comando de manutenção é *deploy*.",
+			"subtitle": "Segue @bugdeproducao",
+			"narration": "Comando de manutenção é deploy. Painel não depende do que monitora. Segue o Bug de Produção."
+		}
+	]
+}

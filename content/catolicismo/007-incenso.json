@@ -1,0 +1,84 @@
+{
+  "id": "incenso-007",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 4: o incenso",
+  "fontes": [
+    "Instrução Geral do Missal Romano (IGMR) nº 276-277: uso do incenso na Missa (entrada, Evangelho, oferendas, depois da consagração); incensar = honra e oração — link a confirmar",
+    "Salmo 141(140),2: 'suba a minha oração como incenso' (conferir tradução usada no Brasil) — a confirmar",
+    "Êxodo 30,1-8 (altar do incenso no culto de Israel) e Apocalipse 8,3-4 (fumaça do incenso com as orações dos santos) — a confirmar",
+    "Catecismo da Igreja Católica: menção ao incenso entre os sinais litúrgicos — número a confirmar"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) IGMR 276: momentos de uso (fala cita entrada, Evangelho e oferendas, sem listar todos); (b) IGMR 277: incensar honra pessoas e objetos (fala: altar, livro do Evangelho e o povo; conferir); (c) fala: 'a fumaça que sobe lembra a oração que sobe' (Salmo 141,2; Ap 8,3-4); (d) 'já aparecia no culto do Templo, em Israel' (Êxodo 30); (e) incenso é opcional ('pode ser usado', IGMR 276). Sem datas, sem números. Visual: turíbulo, fumaça dourada, luz; sem figuras divinas. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos (só luz dourada, mãos, cruz, sacrário, turíbulo, igreja, objetos); Lia e Vovó Rosa conforme fichas aprovadas; sem sigla; imagens não geradas; sem leitura de fé além do ensino oficial.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. OK; IGMR 276 (facultativo), Sl 141,2 e Ex 30 conferem.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "Por que sai *tanta fumaça* na Missa?",
+      "src": "media/catolicismo/incenso-007/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, turíbulo dourado balançando e soltando fumaça perfumada que sobe em espirais de luz dourada até as abóbadas; Lia de olhos arregalados, maravilhada, Vovó Rosa sorrindo.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, turíbulo dourado balançando e soltando fumaça perfumada que sobe em espirais de luz dourada até as abóbadas; Lia de olhos arregalados, maravilhada, Vovó Rosa sorrindo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Por que sai tanta fumaça cheirosa na Missa? Não é só pelo cheiro."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-1.png",
+      "tela": "É incenso",
+      "fundo": "Close do turíbulo balançando preso por correntinhas, brasas brilhando e fumaça dourada; sem rosto à mostra.",
+      "imagem_prompt": "Close do turíbulo balançando preso por correntinhas, brasas brilhando e fumaça dourada; sem rosto à mostra. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "É incenso, queimado num turíbulo em algumas Missas e celebrações."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-2.png",
+      "tela": "A oração sobe",
+      "fundo": "Fumaça dourada subindo em espiral até a luz que entra pelo vitral; mãos juntas em primeiro plano embaixo.",
+      "imagem_prompt": "Fumaça dourada subindo em espiral até a luz que entra pelo vitral; mãos juntas em primeiro plano embaixo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "A fumaça que sobe lembra a oração que sobe até Deus."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-3.png",
+      "tela": "O Salmo",
+      "fundo": "Livro aberto de Salmos sobre uma estante de madeira com fumaça de incenso pairando sobre as páginas, luz dourada.",
+      "imagem_prompt": "Livro aberto de Salmos sobre uma estante de madeira com fumaça de incenso pairando sobre as páginas, luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "O Salmo 141 compara a oração ao incenso."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-4.png",
+      "tela": "Quando se usa",
+      "fundo": "Procissão de entrada com turíbulo e cruz processional, de costas, sem rostos, luz dourada pelo corredor da igreja.",
+      "imagem_prompt": "Procissão de entrada com turíbulo e cruz processional, de costas, sem rostos, luz dourada pelo corredor da igreja. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "O Missal prevê o incenso na entrada, no Evangelho e na preparação das oferendas."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-5.png",
+      "tela": "Honra",
+      "fundo": "Incensando o altar com o turíbulo em close, fumaça cercando um livro do Evangelho fechado sobre o altar; sem rostos.",
+      "imagem_prompt": "Incensando o altar com o turíbulo em close, fumaça cercando um livro do Evangelho fechado sobre o altar; sem rostos. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Também se incensa para honrar: o altar, o livro do Evangelho e o povo."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/incenso-007/cena-6.png",
+      "tela": "Um costume bíblico",
+      "fundo": "Pequeno altar antigo de bronze com incenso aceso em um templo de pedra, estilo 3D chibi, luz dourada.",
+      "imagem_prompt": "Pequeno altar antigo de bronze com incenso aceso em um templo de pedra, estilo 3D chibi, luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Esse costume já aparecia no culto do Templo, em Israel."
+    },
+    {
+      "type": "outro",
+      "title": "Fumaça que sobe, *oração que sobe*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "Fumaça que sobe, oração que sobe.",
+      "tela": "Fumaça que sobe, oração que sobe"
+    }
+  ]
+}

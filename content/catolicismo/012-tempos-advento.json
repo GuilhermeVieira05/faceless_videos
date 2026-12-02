@@ -1,0 +1,84 @@
+{
+  "id": "advento-012",
+  "niche": "catolicismo",
+  "title": "Tempos da Igreja 1: o Advento",
+  "fontes": [
+    "Catecismo da Igreja Católica §524 (Advento: a Igreja atualiza a expectativa do Messias e a espera da segunda vinda) e §1163-1173 (ano litúrgico) — vatican.va, a confirmar o texto",
+    "Normas Universais do Ano Litúrgico (Paulo VI, 1969), nº 39-42 (dois aspectos do Advento; quatro domingos) — a confirmar",
+    "Missal Romano: cor roxa no Advento e rosa facultativa no 3º domingo (Gaudete) — a confirmar o texto (IGMR 346)",
+    "Coroa do Advento: costume popular (Bênção da coroa no Livro de Bênçãos) — a confirmar; NÃO citada origem nem data"
+  ],
+  "revisar": "SENTINELA CONFERIR: (a) 'quatro domingos' e 'preparação para o Natal e espera da volta de Jesus' (CIC §524; Normas 39); (b) cor roxa (IGMR 346) e rosa no 3º domingo ('pode', facultativa); (c) coroa de quatro velas = costume popular, não rito obrigatório (fala diz isso); sem origem nem data; (d) a fala 'a luz vai crescendo até o Natal' é imagem editorial, sem doutrina; (e) o Advento de 2026 começou em 29/11 (fala sem data). Sem Menino, Maria, José ou anjos nas imagens. Regras: nenhuma figura de Deus, Cristo, Espírito Santo, Maria, José ou anjos; SEM o Menino Jesus (manjedoura vazia sob luz dourada); só luz dourada, estrela, vela, mãos, objetos, pastores, ovelhas e Magos (humanos); Lia e Vovó Rosa conforme as fichas; sem sigla; imagens não geradas.  REVISÃO DA SENTINELA (2026-12-02): ajustes aplicados. Gancho e título não dizem mais 'a Igreja acende' (coroa é costume popular). CIC 524 conferido; Normas Universais e IGMR 346 ainda 'a confirmar'. 2º domingo 06/12; 3º (rosa) 13/12.",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Tempos da Igreja",
+      "title": "Por que se acende *uma vela por semana*?",
+      "src": "media/catolicismo/advento-012/cena-0.png",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, uma coroa de Advento de galhos verdes com uma vela roxa acesa sobre uma mesa; Lia olhando curiosa com a mão no queixo, Vovó Rosa sorrindo, luz dourada.",
+      "imagem_prompt": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha de florzinha amarela, vestido amarelo de bolinhas, olhos grandes) e Vovó Rosa (avó baixinha, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) numa igreja aconchegante, uma coroa de Advento de galhos verdes com uma vela roxa acesa sobre uma mesa; Lia olhando curiosa com a mão no queixo, Vovó Rosa sorrindo, luz dourada. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "narration": "Por que, antes do Natal, tantas igrejas e famílias acendem uma vela por semana?"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-1.png",
+      "tela": "O Advento",
+      "fundo": "Calendário com quatro domingos marcados em roxo, levando até uma estrela dourada; luz suave.",
+      "imagem_prompt": "Calendário com quatro domingos marcados em roxo, levando até uma estrela dourada; luz suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "É o Advento: os quatro domingos de preparação para o Natal."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-2.png",
+      "tela": "Dois sentidos",
+      "fundo": "Uma estrada com uma estrela dourada ao fundo e, do outro lado, um céu amplo e luminoso; Lia e Vovó Rosa de mãos dadas no caminho.",
+      "imagem_prompt": "Uma estrada com uma estrela dourada ao fundo e, do outro lado, um céu amplo e luminoso; Lia e Vovó Rosa de mãos dadas no caminho. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "Prepara para o nascimento de Jesus e para a sua volta, no fim dos tempos."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-3.png",
+      "tela": "A cor roxa",
+      "fundo": "Altar sóbrio vestido de roxo, com uma vela acesa e ramos verdes, luz dourada suave.",
+      "imagem_prompt": "Altar sóbrio vestido de roxo, com uma vela acesa e ramos verdes, luz dourada suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-left",
+      "narration": "A cor da liturgia é o roxo, sinal de preparação."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-4.png",
+      "tela": "A coroa",
+      "fundo": "Coroa de Advento com quatro velas sobre uma mesa de madeira, Vovó Rosa ao lado explicando; sem texto legível.",
+      "imagem_prompt": "Coroa de Advento com quatro velas sobre uma mesa de madeira, Vovó Rosa ao lado explicando; sem texto legível. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-in",
+      "narration": "A coroa com quatro velas é um costume popular, não um rito obrigatório."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-5.png",
+      "tela": "Uma vela por domingo",
+      "fundo": "Sequência de quatro coroas lado a lado com uma, duas, três e quatro velas acesas, a luz dourada crescendo.",
+      "imagem_prompt": "Sequência de quatro coroas lado a lado com uma, duas, três e quatro velas acesas, a luz dourada crescendo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "pan-right",
+      "narration": "Cada domingo, uma vela a mais, e a luz cresce até o Natal."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/advento-012/cena-6.png",
+      "tela": "O domingo da alegria",
+      "fundo": "Coroa de Advento com uma vela rosa acesa entre as roxas, Lia sorrindo e batendo palmas.",
+      "imagem_prompt": "Coroa de Advento com uma vela rosa acesa entre as roxas, Lia sorrindo e batendo palmas. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, sacrário, igreja e objetos. Personagens conforme as fichas aprovadas: public/personagem/lia/lia-ficha.png e public/personagem/vovo-rosa/vovo-rosa-ficha.png.",
+      "motion": "zoom-out",
+      "narration": "No terceiro domingo, o roxo pode dar lugar ao rosa, cor da alegria."
+    },
+    {
+      "type": "outro",
+      "title": "Uma vela por semana, *a luz cresce*",
+      "subtitle": "Tempos da Igreja",
+      "narration": "Advento: esperar com a luz acesa.",
+      "tela": "Uma vela por semana, a luz cresce"
+    }
+  ]
+}

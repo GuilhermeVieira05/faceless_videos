@@ -1,0 +1,83 @@
+{
+  "id": "sinal-da-cruz-004",
+  "niche": "catolicismo",
+  "title": "Por que a Igreja faz isso? 1: o sinal da cruz",
+  "fontes": [
+    "Catecismo da Igreja Católica §2157 — texto conferido pela Sentinela em cópias (USCCB); parágrafo NÃO aberto no vatican.va; índice em português: https://www.vatican.va/archive/cdc/index_po.htm (link direto do §2157 a confirmar)",
+    "Tertuliano, De corona militis, cap. 3 (c. 211) — tradução de apoio (não oficial): https://www.newadvent.org/fathers/0304.htm",
+    "Instrução Geral do Missal Romano (IGMR), nº 50 (sinal da cruz após o canto de entrada): https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html; bênção final (IGMR 167) e Missal em português: a confirmar",
+    "Apoio possível: CIC §1235 (batismo, marca da cruz de Cristo) — não lido; confirmar antes de usar"
+  ],
+  "revisar": "CONFIRMAR NAS FONTES (não abri os links): (a) Tertuliano, De corona 3, escrito c. 211: 'a cada passo e movimento, ao entrar e sair... marcamos a testa com o sinal da cruz' (a fala diz 'século terceiro' e 'a todo momento', paráfrase; conferir o texto); (b) CIC §2157: começar o dia, as orações e as ações com o sinal da cruz, com a fórmula 'Em nome do Pai e do Filho e do Espírito Santo. Amém'; o parágrafo também diz que o sinal fortalece nas tentações e dificuldades (não usei na fala por duração); (c) gesto atual no rito latino: testa, peito, ombro esquerdo, ombro direito (nas Igrejas orientais a ordem dos ombros é inversa; a fala não detalha a ordem dos ombros além de 'de um ombro ao outro'); (d) 'Na Missa, ele abre a celebração e a bênção final é feita com ele': Missal Romano, a conferir; (e) a tela da cena 1 diz 'mais de 1.800 anos' (c. 211 até hoje): conferir a data do De corona; a lição final ('um gesto pequeno que diz quem somos') é editorial. Regra de doutrina: nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos; Trindade só por luz dourada, mãos e cruz. Elenco fixo: Lia (criança) e Vovó Rosa (avó); cristão antigo na cena 1. Sem sigla, sem datas além de 'século terceiro'. Imagens não geradas. REVISÃO DA SENTINELA (2026-12-01): aprovado com ajustes aplicados: 'no rito latino' (ordem dos ombros difere nas Igrejas orientais); bênção final é do sacerdote (fiéis inclinam a cabeça, benzer-se é costume, não exigência da IGMR); 'a cada passo' (Tertuliano, De corona 3, conferido online); 'Amém' acrescentado (fórmula do CIC §2157); feixes de luz da cena 3 ficam como um só facho que se abre em três raios, sem parecer três figuras. Pendentes de confirmação: §2157 no vatican.va, IGMR 167, §1235 como apoio da 'cruz de Cristo' (a fala sustenta a cruz de Cristo pela tradição do sinal, não pelo texto do §2157).",
+  "scenes": [
+    {
+      "type": "hook",
+      "tag": "Por que a Igreja faz isso?",
+      "title": "Por que a Igreja faz o *sinal da cruz*?",
+      "fundo": "Lia (criança de 7 anos, cabelo cacheado castanho com presilha amarela, vestido amarelo, olhos grandes) e Vovó Rosa (avó, cabelo branco em coque, óculos redondos, xale lilás, sorriso acolhedor) lado a lado numa igreja aconchegante, mãos juntas, luz dourada entrando pelo vitral.",
+      "narration": "Você faz o sinal da cruz desde criança. Mas sabe de onde ele vem?",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-0.png"
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-1.png",
+      "tela": "Tertuliano, século III",
+      "fundo": "Cristão antigo do século III, túnica clara, traçando uma pequena cruz na testa, numa rua de pedra à luz de lamparina; luz dourada no fundo.",
+      "imagem_prompt": "Cristão antigo do século III, túnica clara, traçando uma pequena cruz na testa, numa rua de pedra à luz de lamparina; luz dourada no fundo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "zoom-in",
+      "narration": "No século terceiro, Tertuliano escreveu: os cristãos faziam a cruz na testa a cada passo."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-2.png",
+      "tela": "Testa, peito, ombros",
+      "fundo": "Mãos pequenas da Lia traçando a cruz do peito ao ombro, a Vovó Rosa guiando com carinho; luz dourada suave.",
+      "imagem_prompt": "Mãos pequenas da Lia traçando a cruz do peito ao ombro, a Vovó Rosa guiando com carinho; luz dourada suave. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "zoom-in",
+      "narration": "Hoje, no rito latino, vai da testa ao peito, de um ombro ao outro."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-3.png",
+      "tela": "Em nome do Pai, e do Filho, e do Espírito Santo",
+      "fundo": "Um só facho de luz dourada que se abre em três raios unidos sobre uma cruz de madeira simples, sem formar figuras separadas; Lia e Vovó Rosa de olhos fechados rezando embaixo.",
+      "imagem_prompt": "Um só facho de luz dourada que se abre em três raios unidos sobre uma cruz de madeira simples, sem formar figuras separadas; Lia e Vovó Rosa de olhos fechados rezando embaixo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "pan-right",
+      "narration": "Enquanto isso, dizemos: em nome do Pai, e do Filho, e do Espírito Santo. Amém."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-4.png",
+      "tela": "A Trindade e a cruz de Cristo",
+      "fundo": "Uma cruz de madeira banhada em luz dourada, com três raios de luz que a atravessam; mãos juntas da Lia em primeiro plano.",
+      "imagem_prompt": "Uma cruz de madeira banhada em luz dourada, com três raios de luz que a atravessam; mãos juntas da Lia em primeiro plano. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "zoom-in",
+      "narration": "Invocamos a Santíssima Trindade e lembramos a cruz de Cristo."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-5.png",
+      "tela": "Para começar o dia e a oração",
+      "fundo": "Quarto de criança de manhã, luz do sol na janela, Lia acordando e fazendo o sinal da cruz ao lado da cama; Vovó Rosa na porta sorrindo.",
+      "imagem_prompt": "Quarto de criança de manhã, luz do sol na janela, Lia acordando e fazendo o sinal da cruz ao lado da cama; Vovó Rosa na porta sorrindo. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "pan-left",
+      "narration": "O Catecismo ensina a começar o dia e a oração com o sinal da cruz."
+    },
+    {
+      "type": "media",
+      "src": "media/catolicismo/sinal-da-cruz-004/cena-6.png",
+      "tela": "Na Missa e na bênção",
+      "fundo": "Interior de igreja com altar e velas, Lia e Vovó Rosa de pé nos bancos com a cabeça inclinada, benzendo-se por costume, luz dourada descendo do alto, sem figuras.",
+      "imagem_prompt": "Interior de igreja com altar e velas, Lia e Vovó Rosa de pé nos bancos com a cabeça inclinada, benzendo-se por costume, luz dourada descendo do alto, sem figuras. Render 3D chibi fofo (tipo Pixar/vinil), cores quentes cinematográficas, sem texto nem letras, vertical 9:16, parte de baixo (30%) mais escura e vazia para legenda. Nenhuma figura de Deus, Cristo, Espírito Santo, Maria ou anjos: só luz dourada, mãos, cruz, igreja e objetos.",
+      "motion": "zoom-out",
+      "narration": "Na Missa, ele abre a celebração. O sacerdote dá a bênção final com a cruz."
+    },
+    {
+      "type": "outro",
+      "title": "Um gesto pequeno, *uma fé inteira*",
+      "subtitle": "Por que a Igreja faz isso?",
+      "narration": "Um gesto pequeno, com mais de mil e oitocentos anos.",
+      "tela": "Um gesto pequeno, *com mais de 1.800 anos*"
+    }
+  ]
+}
