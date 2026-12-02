@@ -9,6 +9,6 @@ export const programacao: NicheDefinition = {
 	label: 'Programação',
 	theme: programacaoTheme,
 	scenes: {...coreScenes, code: CodeScene},
-	captionTypes: ['code', 'bullets'],
+	captionTypes: ['code', 'bullets', 'media'],
 	defaultScript: defaultScript as Script,
 };

@@ -60,6 +60,8 @@ export type SceneProps = {
 	frames: number;
 	hasCaptions: boolean;
 	handle: string;
+	/** Modo vídeo curto (roteiro com campo `tela` ou `legenda: "palavra"`): legenda no centro, corte seco, sem personagem. */
+	shorts?: boolean;
 };
 
 export type SceneComponent = React.FC<SceneProps>;

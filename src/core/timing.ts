@@ -5,7 +5,7 @@ import {FPS, HEIGHT, WIDTH} from './layout';
 import type {AnyScene, ResolvedScene, VideoProps} from './types';
 
 /** Silêncio depois da fala, antes de passar pra próxima cena. */
-const AUDIO_TAIL_SECONDS = 0.45;
+const AUDIO_TAIL_SECONDS = 0.2;
 const WORDS_PER_SECOND = 2.6;
 
 export const audioPath = (scriptId: string, index: number) => `audio/${scriptId}/scene-${index}.mp3`;

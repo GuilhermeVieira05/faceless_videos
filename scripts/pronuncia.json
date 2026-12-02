@@ -1,5 +1,17 @@
 {
   "_ajuda": "Troca palavras SÓ no áudio (a legenda não muda). Chave = como está no roteiro, valor = como a voz deve ler. Ignora maiúsculas/minúsculas.",
   "backend": "béquend",
-  "retry": "ritrái"
+  "retry": "ritrái",
+  "Compiègne": "Compiénhe",
+  "Beaurevoir": "Borevuár",
+  "Vaucouleurs": "Vôkulér",
+  "Saint-Ouen": "Sên Tuã",
+  "Domrémy": "Domremí",
+  "S3": "ésse três",
+  "AWS": "á dábliu ésse",
+  "deploy": "diplói",
+  "reflog": "rifilóg",
+  "cache": "cáxe",
+  "Replit": "Réplit",
+  "ChatGPT": "chat gê pê tê"
 }

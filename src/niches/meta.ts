@@ -14,6 +14,7 @@ export const nicheMeta: Record<string, NicheMeta> = {
 		scenes: {
 			hook: ['title'],
 			code: ['code'],
+			media: [],
 			bullets: ['points'],
 			outro: [],
 		},
@@ -25,6 +26,15 @@ export const nicheMeta: Record<string, NicheMeta> = {
 			phrase: ['pt', 'en'],
 			wrongRight: ['wrong', 'right'],
 			example: ['en', 'pt'],
+			bullets: ['points'],
+			outro: [],
+		},
+	},
+	catolicismo: {
+		label: 'Catolicismo',
+		scenes: {
+			hook: ['title'],
+			media: [],
 			bullets: ['points'],
 			outro: [],
 		},
